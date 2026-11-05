@@ -1,0 +1,274 @@
+# Independent adaptive Prepare/GetUp/ReturnStand experiment; defaults unchanged.
+joint_names:
+- FL_hip_joint
+- FL_thigh_joint
+- FL_calf_joint
+- FR_hip_joint
+- FR_thigh_joint
+- FR_calf_joint
+- RL_hip_joint
+- RL_thigh_joint
+- RL_calf_joint
+- RR_hip_joint
+- RR_thigh_joint
+- RR_calf_joint
+rest_pose_rad:
+- 0.3
+- 1.1
+- -2.6
+- -0.3
+- 1.1
+- -2.6
+- 0.3
+- 1.1
+- -2.6
+- -0.3
+- 1.1
+- -2.6
+stand_pose_rad:
+- 0.0
+- 0.8
+- -1.5
+- 0.0
+- 0.8
+- -1.5
+- 0.0
+- 0.8
+- -1.5
+- 0.0
+- 0.8
+- -1.5
+prepare_seconds: 1.0
+rise_seconds: 2.0
+smooth_lie_down: true
+lie_seconds: 2.6
+lie_hold_seconds: 0.2
+lie_release_seconds: 0.8
+stand_kp: 60.0
+stand_kd: 1.5
+passive_kd: 3.0
+torque_limit_nm: 36.0
+physics_dt: 0.005
+policy_enabled: false
+policy_reference_pose_rad: null
+velocity_control:
+  mode: ruckig
+  deceleration:
+  - 3.0
+  - 1.5
+  - 3.0
+  acceleration_jerk:
+  - 5.0
+  - 5.0
+  - 10.0
+  deceleration_jerk:
+  - 15.0
+  - 7.5
+  - 15.0
+  stop_timeout_seconds: 1.0
+  acceleration:
+  - 0.5
+  - 0.5
+  - 1.0
+  joystick_expo:
+  - 0.5
+  - 0.5
+  - 0.5
+  deceleration_seconds: 0.1
+  reverse_hold_seconds: 0.02
+  deadzone: 0.05
+  neutral_seconds: 0.1
+  pose_hold_seconds: 1.0
+policy_sha256: a749be09cec7a10d73ae33d43076fe28ceccee38f102236317bde2085f07dc45
+lie_down:
+  mode: adaptive_ruckig_simple
+  handoff:
+    mode: direct_reverse
+    acceleration_scale: 4.0
+    jerk_scale: 8.0
+    join_speed_scale: 0.2
+    allow_stand_reversal: true
+  lie_pose_rad:
+  - 0.5
+  - 1.1
+  - -2.6
+  - -0.5
+  - 1.1
+  - -2.6
+  - 0.5
+  - 1.1
+  - -2.6
+  - -0.5
+  - 1.1
+  - -2.6
+  max_velocity:
+  - 0.6
+  - 0.68
+  - 0.765
+  - 0.6
+  - 0.68
+  - 0.765
+  - 0.6
+  - 0.68
+  - 0.765
+  - 0.6
+  - 0.68
+  - 0.765
+  max_acceleration:
+  - 1.2
+  - 1.6
+  - 1.8
+  - 1.2
+  - 1.6
+  - 1.8
+  - 1.2
+  - 1.6
+  - 1.8
+  - 1.2
+  - 1.6
+  - 1.8
+  max_jerk:
+  - 6.0
+  - 8.0
+  - 9.0
+  - 6.0
+  - 8.0
+  - 9.0
+  - 6.0
+  - 8.0
+  - 9.0
+  - 6.0
+  - 8.0
+  - 9.0
+  stable_joint_speed: 0.5
+  stable_gyro: 0.25
+  stable_tilt_rad: 0.2617993877991494
+  stable_seconds: 0.1
+  stable_timeout_seconds: 2.0
+  total_timeout_seconds: 12.0
+  joint_error_rad: 0.15
+  joint_speed_rad_s: 0.5
+  descent_recovery_timeout_seconds: 2.0
+  release_seconds: 0.8
+  support_gains:
+    mode: per_leg_adaptive
+    kp_target:
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    - 40
+    kd_target:
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    - 3
+    kp_progress_begin: 0.02
+    kp_progress_end: 0.25
+    kd_progress_end: 0.025
+    kp_rate_per_s: 60.0
+    kd_rate_per_s: 12.0
+    gain_torque_rate_nm_s: 50.0
+  v3:
+    observe_only: true
+    brake_distance_m: 0.119
+    brake_calibrated: true
+    speed_scale: 0.7
+    margin_m: 0.01
+    continuous_approach:
+      enabled: true
+      binned_braking: false
+      soft_speed_m_s: 0.15
+      soft_off_m_s: 0.11
+      brake_distances_m:
+      - 0.044
+      - 0.053
+      - 0.053
+      - 0.053
+      - 0.072
+      - 0.072
+      - 0.104
+      - 0.104
+      - 0.119
+      - 0.119
+      - 0.119
+      - 0.119
+      - 0.037
+      - 0.037
+      - 0.039
+      - 0.039
+      - 0.059
+      - 0.082
+      - 0.095
+      - 0.095
+      - 0.069
+      - 0.088
+      - 0.09
+      - 0.09
+      brake_samples:
+      - 37
+      - 33
+      - 19
+      - 4
+      - 47
+      - 10
+      - 21
+      - 10
+      - 297
+      - 53
+      - 5
+      - 0
+      - 20
+      - 49
+      - 16
+      - 0
+      - 14
+      - 44
+      - 43
+      - 6
+      - 56
+      - 10
+      - 4
+      - 0
+      soft_margin_m: 0.025
+      hard_speed_m_s: 0.25
+      low_entry_scale: 0.3
+    # Lie profile retained from the bidirectional test release.
+    # Adaptive standing validation is recorded in the independent release report.
+    # Qualified for supervised experimental tests; hardware acceptance pending.
+    simulation_qualified: true
+    monitor: false
+
+stand_up:
+  mode: adaptive_ruckig
+  prepare:
+    max_velocity: [0.6, 0.68, 0.765, 0.6, 0.68, 0.765, 0.6, 0.68, 0.765, 0.6, 0.68, 0.765]
+    max_acceleration: [1.2, 1.6, 1.8, 1.2, 1.6, 1.8, 1.2, 1.6, 1.8, 1.2, 1.6, 1.8]
+    max_jerk: [6, 8, 9, 6, 8, 9, 6, 8, 9, 6, 8, 9]
+  rise:
+    max_velocity: [0.6, 0.68, 1.0, 0.6, 0.68, 1.0, 0.6, 0.68, 1.0, 0.6, 0.68, 1.0]
+    max_acceleration: [1.2, 1.6, 1.8, 1.2, 1.6, 1.8, 1.2, 1.6, 1.8, 1.2, 1.6, 1.8]
+    max_jerk: [6, 8, 9, 6, 8, 9, 6, 8, 9, 6, 8, 9]
+  prepare_error_rad: 0.05
+  prepare_speed_rad_s: 0.1
+  stable_joint_speed: 0.5
+  stable_gyro: 0.25
+  stable_tilt_rad: 0.2617993877991494
+  stable_seconds: 0.1
+  stable_timeout_seconds: 2.0
+  total_timeout_seconds: 12.0

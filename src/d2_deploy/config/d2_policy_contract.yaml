@@ -1,0 +1,21 @@
+schema_version: 1
+task_id: RobotLab-D2-v0
+joint_order: [FL_hip_joint, FL_thigh_joint, FL_calf_joint, FR_hip_joint, FR_thigh_joint, FR_calf_joint, RL_hip_joint, RL_thigh_joint, RL_calf_joint, RR_hip_joint, RR_thigh_joint, RR_calf_joint]
+observation:
+  single_frame_dimension: 45
+  history_length: 10
+  flattened_dimension: 450
+  layout: term_major_oldest_first
+  terms: [ang_vel, projected_gravity, velocity_command, joint_pos, joint_vel, last_action]
+  scales: {ang_vel: 0.25, projected_gravity: 1.0, velocity_command: 1.0, joint_pos: 1.0, joint_vel: 0.05, last_action: 1.0}
+action:
+  dimension: 12
+  scale: 0.25
+  default_q: [0.1, 0.8, -1.5, -0.1, 0.8, -1.5, 0.1, 1.0, -1.5, -0.1, 1.0, -1.5]
+control: {motor_hz: 200, policy_hz: 50, motor_pd: true, kp: 25.0, kd: 0.5, dq_des: 0.0, tau_ff: 0.0}
+command_limits: [0.5, 0.5, 1.0]
+motor_contract:
+  model: RobStride_06
+  data_revision: official_manual_260428_v2
+  source_sha256: 1b53b058c6b65dde4ef6e055c4bc73847a9bcb66a9879404e5a746634ab93e52
+  protection: deployment_envelope_plus_persistent_overload

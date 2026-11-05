@@ -1,0 +1,35 @@
+{
+  "head": "f5391dd475f226f5415249e21adb1596ad5366aa",
+  "overlay_sha256": {
+    "README.md": "56c3ecb78a5cd8138c2104827cb5f016518a31a611ca4f629b7d555d16abe856",
+    "scripts/verify_d2.sh": "115f57d56fbb82d000d6f14c0d22581ea48e8034e2e481aa9acf16cfee54a989",
+    "scripts/d2_motor_tools_common.py": "9b7dda5eede7b18c5915cf03bf7366505acff4d6c54fb33c314384439edf1ade",
+    "scripts/set_d2_can_ids.py": "8972b265764b63ac75196bbaea4ee716c8d2668b34316bf413cd18307bbb585b",
+    "scripts/set_d2_fl_zero.py": "309cdf656529d1127232a16526dcf2070452a56cec55c122da6acf5adb539b5f",
+    "scripts/set_d2_fr_zero.py": "37c8d7aba9fc3e93192b318a50c987f46713fc0adab59aa1a3dd7018823d5a37",
+    "scripts/set_d2_rear_zero.py": "cc6ca57d0cd66c666a696040cf46c5d7c5847b764d67e28e9ec71132d8582640",
+    "scripts/set_rs06_zero.py": "16ce55f596833565d373922c2006a96dbb85d4f404bf667ec4f75eba36ed0512",
+    "scripts/test_d2_can_id_retry.py": "5e058766a601fc3aae152276fa8a6498b7b1a67afbb21b4655e0613e33d769c4",
+    "scripts/test_d2_can_ids.py": "06017d46608d4b661b235cd1098b3e061ddf1b53f108ff94018637f0693a9653",
+    "scripts/test_d2_motor_tools.py": "d66ca679d42b9e505650c2955587d9b4231a96590a9f9f078e4a92f9a044691d",
+    "scripts/test_rs06_zero.py": "77377a60b85f29c0617373da10560b33fcf41115ea8602ddfd5d0d9c9d2e2fc5",
+    "src/d2_deploy/docs/MOTOR_TOOLS_CN.md": "42917d668020211592089dd7a9157dc3a5f0e1e8abc85543803757191d1249bb"
+  },
+  "active_policy_link": "../d2_moe_cts_31500/policy.onnx",
+  "policy_sha256": "c0f9a44ddf209b593dafb7b4e52e857e17a196bbf4bb8a9aa6f8100bb6832170",
+  "preserved_overlay_files": [
+    "scripts/verify_d2.sh",
+    "scripts/d2_motor_tools_common.py",
+    "scripts/set_d2_can_ids.py",
+    "scripts/set_d2_fl_zero.py",
+    "scripts/set_d2_fr_zero.py",
+    "scripts/set_d2_rear_zero.py",
+    "scripts/set_rs06_zero.py",
+    "scripts/test_d2_can_id_retry.py",
+    "scripts/test_d2_can_ids.py",
+    "scripts/test_d2_motor_tools.py",
+    "scripts/test_rs06_zero.py",
+    "src/d2_deploy/docs/MOTOR_TOOLS_CN.md"
+  ],
+  "inherited_readme_preserved": true
+}

@@ -1,0 +1,2 @@
+*.sh eol=lf
+/library/packages/*.tar.gz -text

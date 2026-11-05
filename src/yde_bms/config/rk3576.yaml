@@ -1,0 +1,11 @@
+yde_bms_node:
+  ros__parameters:
+    port: /dev/ttyS8
+    baud: 9600
+    address: 1
+    read_function: 4
+    poll_hz: 1.0
+    extended_period_s: 5.0
+    response_timeout_ms: 500
+    stale_timeout_s: 3.0
+    frame_id: battery_link

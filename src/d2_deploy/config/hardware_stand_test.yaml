@@ -1,0 +1,65 @@
+# 2026-09-23: Removed the four historical +2*pi translations after hardware re-zeroing.
+# Original calibration offsets retained; no automatic wrapping or hardware parameter changes.
+# Supervised stand TEST, explicitly selected by --test. No policy.
+# User waived historical acceptance records on 2026-09-22.
+# Limits below come from the D2 URDF, NOT physical-limit measurements.
+# Firmware and CAN timeout are read/verified live; historical flags remain false.
+control_profile: stand_only
+mapping_verified: true
+mapping_verification: user_confirmed_all_12_20260922
+schema_version: 2
+simulation: false
+commissioned: false
+policy_contract: d2_policy_contract.yaml
+require_model_qualification: false
+host_can_id: 0
+bitrate: 1000000
+command_hz: 200
+real_time: {motor_cpu: 4, policy_cpu: 5, motor_priority: 60, can_rx_cpu: 6, can_rx_priority: 70, imu_cpu: 7, imu_priority: 65}
+input: {require_joystick: false}
+safety:
+  # 2026-10-14: User disabled calf feedback angle bounds at startup and runtime.
+  check_calf_feedback_limits: false
+  active_torque_limit_nm: 36
+  transition_torque_limit_nm: 36
+  # Host stops all motors when any motor feedback reaches 120 C.
+  temperature_limit_c: 120
+  tilt_limit_rad: 0.7853981633974483
+  tilt_duration_ms: 100
+  action_timeout_ms: 60
+  watchdog_verified: false
+imu:
+  device: auto
+  baud: 2000000
+  calibrated: false
+  mount_rpy: [0.0, 0.0, 3.141592653589793]
+joints:
+  - {name: FL_hip_joint, bus: can1, can_id: 1, firmware: runtime_discovery, direction: -1, offset_rad: 0.837758041, external_ratio: 1, hard_lower_rad: -1.05, hard_upper_rad: 1.05, soft_lower_rad: -1.04, soft_upper_rad: 1.04, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: FL_thigh_joint, bus: can1, can_id: 2, firmware: runtime_discovery, direction: -1, offset_rad: 2.923426497, external_ratio: 1, hard_lower_rad: -1.57, hard_upper_rad: 3.49, soft_lower_rad: -1.56, soft_upper_rad: 3.4800000000000004, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: FL_calf_joint, bus: can1, can_id: 3, firmware: runtime_discovery, direction: -1, offset_rad: -2.722713633, external_ratio: 1, hard_lower_rad: -2.72, hard_upper_rad: -0.84, feedback_tolerance_rad: 0.06, soft_lower_rad: -2.7100000000000004, soft_upper_rad: -0.85, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: FR_hip_joint, bus: can0, can_id: 1, firmware: runtime_discovery, direction: -1, offset_rad: -0.837758041, external_ratio: 1, hard_lower_rad: -1.05, hard_upper_rad: 1.05, soft_lower_rad: -1.04, soft_upper_rad: 1.04, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: FR_thigh_joint, bus: can0, can_id: 2, firmware: runtime_discovery, direction: 1, offset_rad: -2.923426497, external_ratio: 1, hard_lower_rad: -1.57, hard_upper_rad: 3.49, soft_lower_rad: -1.56, soft_upper_rad: 3.4800000000000004, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: FR_calf_joint, bus: can0, can_id: 3, firmware: runtime_discovery, direction: 1, offset_rad: 2.722713633, external_ratio: 1, hard_lower_rad: -2.72, hard_upper_rad: -0.84, feedback_tolerance_rad: 0.06, soft_lower_rad: -2.7100000000000004, soft_upper_rad: -0.85, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: RL_hip_joint, bus: can2, can_id: 1, firmware: runtime_discovery, direction: 1, offset_rad: -0.837758041, external_ratio: 1, hard_lower_rad: -1.05, hard_upper_rad: 1.05, soft_lower_rad: -1.04, soft_upper_rad: 1.04, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: RL_thigh_joint, bus: can2, can_id: 2, firmware: runtime_discovery, direction: -1, offset_rad: 4.494222824, external_ratio: 1, hard_lower_rad: -0.52, hard_upper_rad: 4.54, soft_lower_rad: -0.51, soft_upper_rad: 4.53, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: RL_calf_joint, bus: can2, can_id: 3, firmware: runtime_discovery, direction: -1, offset_rad: -2.722713633, external_ratio: 1, hard_lower_rad: -2.72, hard_upper_rad: -0.84, feedback_tolerance_rad: 0.06, soft_lower_rad: -2.7100000000000004, soft_upper_rad: -0.85, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: RR_hip_joint, bus: can3, can_id: 1, firmware: runtime_discovery, direction: 1, offset_rad: 0.837758041, external_ratio: 1, hard_lower_rad: -1.05, hard_upper_rad: 1.05, soft_lower_rad: -1.04, soft_upper_rad: 1.04, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: RR_thigh_joint, bus: can3, can_id: 2, firmware: runtime_discovery, direction: 1, offset_rad: -4.494222824, external_ratio: 1, hard_lower_rad: -0.52, hard_upper_rad: 4.54, soft_lower_rad: -0.51, soft_upper_rad: 4.53, max_velocity_rad_s: 4, watchdog_verified: false}
+  - {name: RR_calf_joint, bus: can3, can_id: 3, firmware: runtime_discovery, direction: 1, offset_rad: 2.722713633, external_ratio: 1, hard_lower_rad: -2.72, hard_upper_rad: -0.84, feedback_tolerance_rad: 0.06, soft_lower_rad: -2.7100000000000004, soft_upper_rad: -0.85, max_velocity_rad_s: 4, watchdog_verified: false}
+configuration_status: supervised_test_using_urdf_guards_live_feedback_and_timeout_checks
+
+# Low SOC exits motion only; BMS monitoring and Linux remain running.
+# Lost battery data warns at runtime, but prevents a new motor enable.
+battery_protection:
+  enabled: true
+  topic: /battery/state
+  stop_percentage: 0.05
+  start_percentage: 0.08
+  confirm_samples: 2
+  stale_seconds: 3.0
+  startup_seconds: 5.0
+  lie_timeout_seconds: 12.0
+  joint_error_rad: 0.15
+  joint_speed_rad_s: 0.5
+  settle_seconds: 0.2
+  settle_timeout_seconds: 2.0

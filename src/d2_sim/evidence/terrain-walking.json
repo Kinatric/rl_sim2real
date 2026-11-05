@@ -1,0 +1,55 @@
+{
+  "finite": true,
+  "max_torque_nm": 18.34876957,
+  "torque_limit_ok": true,
+  "torque_envelope_ok": true,
+  "speed_guard_clips": 0.0,
+  "max_tilt_deg": 6.802887529,
+  "max_limit_violation_rad": 0.04968916419,
+  "tracking": [
+    {
+      "axis": "vx",
+      "command": 0.3,
+      "measured": 0.27402771875366666,
+      "feet_lifted": true,
+      "passed": true
+    },
+    {
+      "axis": "vx",
+      "command": -0.3,
+      "measured": -0.24928581314983334,
+      "feet_lifted": true,
+      "passed": true
+    },
+    {
+      "axis": "vy",
+      "command": 0.3,
+      "measured": 0.25941427821633334,
+      "feet_lifted": true,
+      "passed": true
+    },
+    {
+      "axis": "vy",
+      "command": -0.3,
+      "measured": -0.24840030329966667,
+      "feet_lifted": true,
+      "passed": true
+    },
+    {
+      "axis": "wz",
+      "command": 0.3,
+      "measured": 0.252903331394,
+      "feet_lifted": true,
+      "passed": true
+    },
+    {
+      "axis": "wz",
+      "command": -0.3,
+      "measured": -0.23799322046683333,
+      "feet_lifted": true,
+      "passed": true
+    }
+  ],
+  "ended_passive": true,
+  "passed": true
+}

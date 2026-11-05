@@ -1,0 +1,62 @@
+[
+  {
+    "name": "baseline_stand",
+    "base_displacement_m": 1.3081121389546883e-05,
+    "base_yaw_change_deg": -3.841362878860329e-06,
+    "mean_contact_slip_m_s": 3.527277680951175e-07,
+    "p95_contact_slip_m_s": 1.712800187e-06,
+    "max_tilt_deg": 0.9156425595,
+    "foot_xy_extent_m": 2.2068285950657924e-05,
+    "four_contacts_fraction": 1
+  },
+  {
+    "name": "baseline_rl",
+    "base_displacement_m": 0.019016121630732484,
+    "base_yaw_change_deg": -8.3897082137758,
+    "mean_contact_slip_m_s": 0.0038365724655912425,
+    "p95_contact_slip_m_s": 0.01313407441,
+    "max_tilt_deg": 3.315029174,
+    "foot_xy_extent_m": 0.08751131691237042,
+    "four_contacts_fraction": 1
+  },
+  {
+    "name": "elliptic10_stand",
+    "base_displacement_m": 0.0021682896259139738,
+    "base_yaw_change_deg": -0.00021016167785010677,
+    "mean_contact_slip_m_s": 0.0001624286035982382,
+    "p95_contact_slip_m_s": 0.0005694778257,
+    "max_tilt_deg": 0.8977856533,
+    "foot_xy_extent_m": 0.009610730185783569,
+    "four_contacts_fraction": 1
+  },
+  {
+    "name": "elliptic10_rl",
+    "base_displacement_m": 0.013788001825621626,
+    "base_yaw_change_deg": 1.8599155650950763,
+    "mean_contact_slip_m_s": 0.0005982537698158008,
+    "p95_contact_slip_m_s": 0.001084420069,
+    "max_tilt_deg": 2.367334944,
+    "foot_xy_extent_m": 0.041161400400411524,
+    "four_contacts_fraction": 1
+  },
+  {
+    "name": "noslip_stand",
+    "base_displacement_m": 2.5682028322485845e-05,
+    "base_yaw_change_deg": 0.00031756979169784847,
+    "mean_contact_slip_m_s": 3.921468431497603e-08,
+    "p95_contact_slip_m_s": 1.108271145e-07,
+    "max_tilt_deg": 0.3655638254,
+    "foot_xy_extent_m": 4.393825763504323e-06,
+    "four_contacts_fraction": 1
+  },
+  {
+    "name": "noslip_rl",
+    "base_displacement_m": 0.002446352451093012,
+    "base_yaw_change_deg": 0.13567979034867483,
+    "mean_contact_slip_m_s": 1.833120591849216e-07,
+    "p95_contact_slip_m_s": 7.042180568e-07,
+    "max_tilt_deg": 1.281460995,
+    "foot_xy_extent_m": 0.00023272220791066957,
+    "four_contacts_fraction": 1
+  }
+]

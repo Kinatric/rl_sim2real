@@ -1,0 +1,197 @@
+{
+  "model_sha256": "a749be09cec7a10d73ae33d43076fe28ceccee38f102236317bde2085f07dc45",
+  "origin": "2026-10-07 pre-implementation isolated policy sweep; not the native FSM",
+  "note": "Keep these failing parameter combinations in the native regression. Identical outcomes are not expected across different startup FSM and actuator delay implementations. Never mark them as expected passes.",
+  "failed_cases": [
+    {
+      "v": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "delay": 0,
+      "mu": 0.6,
+      "release_s": 10.16,
+      "T": "t100",
+      "stop_s": 0.435,
+      "travel_m": 0.4557627649463178,
+      "tilt_deg": 8.990130190072994,
+      "min_height_m": 0.26308362191274987,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 23.386027944174643,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 2,
+      "joint_violation_rad": 0.0,
+      "failed": true
+    },
+    {
+      "v": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "delay": 2,
+      "mu": 0.6,
+      "release_s": 10.0,
+      "T": "t100",
+      "stop_s": 0.42,
+      "travel_m": 0.4355030107128557,
+      "tilt_deg": 8.802175765217378,
+      "min_height_m": 0.29518680455178536,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 25.893223395434976,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 0,
+      "joint_violation_rad": 0.06589054350879442,
+      "failed": true
+    },
+    {
+      "v": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "delay": 4,
+      "mu": 0.6,
+      "release_s": 10.0,
+      "T": "t100",
+      "stop_s": 0.595,
+      "travel_m": 0.5555237659863133,
+      "tilt_deg": 7.536619924865365,
+      "min_height_m": 0.2855867013864007,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 27.634157244101687,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 0,
+      "joint_violation_rad": 0.06511858423411054,
+      "failed": true
+    },
+    {
+      "v": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "delay": 4,
+      "mu": 0.6,
+      "release_s": 10.16,
+      "T": "t100",
+      "stop_s": 0.5,
+      "travel_m": 0.4945319724048341,
+      "tilt_deg": 10.142635490604029,
+      "min_height_m": 0.2867626234739577,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 26.967973290801034,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 0,
+      "joint_violation_rad": 0.09068196526523875,
+      "failed": true
+    },
+    {
+      "v": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "delay": 0,
+      "mu": 1.0,
+      "release_s": 10.16,
+      "T": "t100",
+      "stop_s": 0.6,
+      "travel_m": 0.2914509788942199,
+      "tilt_deg": 9.690535299518201,
+      "min_height_m": 0.2622518186587853,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 29.298333743441,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 1,
+      "joint_violation_rad": 0.0,
+      "failed": true
+    },
+    {
+      "v": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "delay": 2,
+      "mu": 1.0,
+      "release_s": 10.0,
+      "T": "t100",
+      "stop_s": 0.4,
+      "travel_m": 0.3861563753390772,
+      "tilt_deg": 11.20428344246672,
+      "min_height_m": 0.25889224782320425,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 25.485281625646213,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 1,
+      "joint_violation_rad": 0.0,
+      "failed": true
+    },
+    {
+      "v": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "delay": 4,
+      "mu": 1.0,
+      "release_s": 10.0,
+      "T": "t100",
+      "stop_s": 0.275,
+      "travel_m": 0.3503438362170008,
+      "tilt_deg": 11.303188608823993,
+      "min_height_m": 0.25791854544222625,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 33.77929898600265,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 2,
+      "joint_violation_rad": 0.0,
+      "failed": true
+    },
+    {
+      "v": [
+        2.0,
+        1.0,
+        2.0
+      ],
+      "delay": 4,
+      "mu": 1.0,
+      "release_s": 10.16,
+      "T": "t100",
+      "stop_s": 0.465,
+      "travel_m": 0.41724450104605126,
+      "tilt_deg": 12.574978389205947,
+      "min_height_m": 0.2571335776340813,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 29.426350219599563,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 2,
+      "joint_violation_rad": 0.028813488151475886,
+      "failed": true
+    },
+    {
+      "v": [
+        -1.1547005383792517,
+        0.5773502691896258,
+        1.1547005383792517
+      ],
+      "delay": 4,
+      "mu": 0.6,
+      "release_s": 10.16,
+      "T": "t100",
+      "stop_s": 0.45,
+      "travel_m": 0.2802519452714824,
+      "tilt_deg": 7.23063773889585,
+      "min_height_m": 0.285174184788578,
+      "torque_clipped_joint_steps": 0,
+      "peak_tau_nm": 18.310092563060188,
+      "speed_clips": 0,
+      "nonfoot_contact_steps": 0,
+      "joint_violation_rad": 0.07071361726679604,
+      "failed": true,
+      "origin": "pre-plan normalized-vector exploration; replay this exact vector without adding any combination limiter"
+    }
+  ]
+}

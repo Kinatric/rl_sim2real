@@ -1,0 +1,45 @@
+{
+  "checkpoint": "model_31500.pt",
+  "iteration": 31500,
+  "checkpoint_sha256": "f62ae2e596ecce259526dce965172ff13af196d3f8ca149f487d9a24edc643a4",
+  "run": "/root/gpufree-data/lost+found/project/go2_rl_robotlab/logs/rsl_rl/d2_moe_cts/d2-speed-4gpu-8192-20260920-130910",
+  "run_identity_sha256": "d70441ef9c9d662253de3e94a71094fbf5d83580ed90c47070084a047470fe5d",
+  "onnx_sha256": "c0f9a44ddf209b593dafb7b4e52e857e17a196bbf4bb8a9aa6f8100bb6832170",
+  "input": [
+    1,
+    450
+  ],
+  "output": [
+    1,
+    12
+  ],
+  "layout": "term-major, oldest-to-newest",
+  "physics_dt": 0.005,
+  "decimation": 4,
+  "default_q": [
+    0.1,
+    0.8,
+    -1.5,
+    -0.1,
+    0.8,
+    -1.5,
+    0.1,
+    1.0,
+    -1.5,
+    -0.1,
+    1.0,
+    -1.5
+  ],
+  "action_scale": 0.25,
+  "kp": 25.0,
+  "kd": 0.5,
+  "command_limits": [
+    2.0,
+    1.0,
+    2.0
+  ],
+  "validation_cases": 160,
+  "max_abs_error": 1.33514404296875e-05,
+  "atol": 1e-05,
+  "rtol": 0.0001
+}

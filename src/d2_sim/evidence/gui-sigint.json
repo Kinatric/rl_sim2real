@@ -1,0 +1,5 @@
+{
+  "sigint_exit_code": 0,
+  "released_resources": true,
+  "scope": "SIGINT handler tested; physical Ctrl+C keystroke not tested"
+}

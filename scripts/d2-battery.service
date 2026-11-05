@@ -1,0 +1,27 @@
+[Unit]
+Description=Read-only Yunideal RS485 battery monitor
+After=local-fs.target
+StartLimitIntervalSec=60
+StartLimitBurst=10
+
+[Service]
+Type=exec
+User=navbot
+Group=navbot
+SupplementaryGroups=dialout
+WorkingDirectory=/home/navbot/project/rl_sim2real
+EnvironmentFile=-/etc/default/d2-battery
+ExecStart=/bin/bash /home/navbot/project/rl_sim2real/scripts/run_battery.sh
+CPUSchedulingPolicy=other
+CPUAffinity=0 1 2 3
+Nice=5
+StandardOutput=journal
+StandardError=inherit
+KillMode=control-group
+KillSignal=SIGINT
+TimeoutStopSec=8
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

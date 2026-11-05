@@ -1,0 +1,74 @@
+[
+  {
+    "version": "3.2.7",
+    "tracking": [
+      {
+        "axis": "vx",
+        "command": 0.1,
+        "measured": 0.014411823282869465
+      },
+      {
+        "axis": "vx",
+        "command": -0.1,
+        "measured": -0.04341658507841667
+      },
+      {
+        "axis": "vy",
+        "command": 0.1,
+        "measured": 0.017128610699106667
+      },
+      {
+        "axis": "vy",
+        "command": -0.1,
+        "measured": -0.03861150214248334
+      },
+      {
+        "axis": "wz",
+        "command": 0.1,
+        "measured": 0.04967859414623943
+      },
+      {
+        "axis": "wz",
+        "command": -0.1,
+        "measured": -0.07140292419163316
+      }
+    ],
+    "max_tilt_deg": 9.022811424
+  },
+  {
+    "version": "3.3.7",
+    "tracking": [
+      {
+        "axis": "vx",
+        "command": 0.1,
+        "measured": 0.014420722821223456
+      },
+      {
+        "axis": "vx",
+        "command": -0.1,
+        "measured": -0.0428399062711
+      },
+      {
+        "axis": "vy",
+        "command": 0.1,
+        "measured": 0.055293527095316666
+      },
+      {
+        "axis": "vy",
+        "command": -0.1,
+        "measured": -0.042467820550433334
+      },
+      {
+        "axis": "wz",
+        "command": 0.1,
+        "measured": 0.0451135711705835
+      },
+      {
+        "axis": "wz",
+        "command": -0.1,
+        "measured": -0.065386266797705
+      }
+    ],
+    "max_tilt_deg": 8.441562968
+  }
+]

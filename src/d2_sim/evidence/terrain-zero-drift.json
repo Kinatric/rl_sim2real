@@ -1,0 +1,22 @@
+{
+  "flat": {
+    "base_displacement_m": 0.002446352451093012,
+    "yaw_change_deg": 0.13567979034867483,
+    "max_foot_xy_extent_m": 0.00023272220791066957,
+    "mean_contact_slip_m_s": 1.833120591849216e-07,
+    "p95_contact_slip_m_s": 7.042180568e-07,
+    "max_tilt_deg": 1.281460995,
+    "four_contacts": true,
+    "passed": true
+  },
+  "course": {
+    "base_displacement_m": 0.002446352451093012,
+    "yaw_change_deg": 0.13567979034867483,
+    "max_foot_xy_extent_m": 0.00023272220791066957,
+    "mean_contact_slip_m_s": 1.833120591849216e-07,
+    "p95_contact_slip_m_s": 7.042180568e-07,
+    "max_tilt_deg": 1.281460995,
+    "four_contacts": true,
+    "passed": true
+  }
+}

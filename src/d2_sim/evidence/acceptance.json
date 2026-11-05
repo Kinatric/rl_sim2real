@@ -1,0 +1,109 @@
+{
+  "standlie": {
+    "finite": true,
+    "max_torque_nm": 11.37651499,
+    "torque_limit_ok": true,
+    "torque_envelope_ok": true,
+    "speed_guard_clips": 0.0,
+    "max_tilt_deg": 5.307956388,
+    "max_limit_violation_rad": 0.04233769175,
+    "cycles": [
+      {
+        "cycle": 1,
+        "four_feet": true,
+        "tilt_deg": 0.9205089132,
+        "joint_error_rad": 0.10934690100000011,
+        "joint_speed_rad_s": 0.000210937952,
+        "rest_supported": true,
+        "rest_speed_m_s": 1.688186699e-06,
+        "pass": true
+      },
+      {
+        "cycle": 2,
+        "four_feet": true,
+        "tilt_deg": 0.9205089134,
+        "joint_error_rad": 0.10934690100000011,
+        "joint_speed_rad_s": 0.0002109379553,
+        "rest_supported": true,
+        "rest_speed_m_s": 1.68818671e-06,
+        "pass": true
+      },
+      {
+        "cycle": 3,
+        "four_feet": true,
+        "tilt_deg": 0.9205089134,
+        "joint_error_rad": 0.10934690100000011,
+        "joint_speed_rad_s": 0.0002109379551,
+        "rest_supported": true,
+        "rest_speed_m_s": 1.68818672e-06,
+        "pass": true
+      }
+    ],
+    "passed": true
+  },
+  "zero_command": {
+    "finite": true,
+    "max_torque_nm": 13.894189,
+    "torque_limit_ok": true,
+    "torque_envelope_ok": true,
+    "speed_guard_clips": 0.0,
+    "max_tilt_deg": 5.263151284,
+    "max_limit_violation_rad": 0.04233769175,
+    "rl_seconds": 60.565,
+    "rl_max_tilt_deg": 3.366180059,
+    "ended_passive": true,
+    "passed": true
+  },
+  "motion": {
+    "finite": true,
+    "max_torque_nm": 14.37297764,
+    "torque_limit_ok": true,
+    "torque_envelope_ok": true,
+    "speed_guard_clips": 0.0,
+    "max_tilt_deg": 8.441562968,
+    "max_limit_violation_rad": 0.04233769175,
+    "tracking": [
+      {
+        "axis": "vx",
+        "command": 0.1,
+        "mean_measured": 0.014420722821223456,
+        "passed": false
+      },
+      {
+        "axis": "vx",
+        "command": -0.1,
+        "mean_measured": -0.0428399062711,
+        "passed": true
+      },
+      {
+        "axis": "vy",
+        "command": 0.1,
+        "mean_measured": 0.055293527095316666,
+        "passed": true
+      },
+      {
+        "axis": "vy",
+        "command": -0.1,
+        "mean_measured": -0.042467820550433334,
+        "passed": true
+      },
+      {
+        "axis": "wz",
+        "command": 0.1,
+        "mean_measured": 0.0451135711705835,
+        "passed": true
+      },
+      {
+        "axis": "wz",
+        "command": -0.1,
+        "mean_measured": -0.065386266797705,
+        "passed": true
+      }
+    ],
+    "rl_max_tilt_deg": 8.441562968,
+    "ended_passive": true,
+    "post_policy_stand_passed": true,
+    "passed": false
+  },
+  "passed": false
+}

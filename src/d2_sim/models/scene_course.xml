@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="d2_quadruped_course">
+  <include file="scene_flat.xml" />
+  <asset>
+    <material name="terrain_stairs" rgba="0.74 0.47 0.20 1" specular="0" shininess="0" />
+    <material name="terrain_ramp" rgba="0.32 0.58 0.44 1" specular="0" shininess="0" />
+    <material name="terrain_rough" rgba="0.43 0.46 0.50 1" specular="0" shininess="0" />
+    <material name="terrain_stones" rgba="0.57 0.47 0.36 1" specular="0" shininess="0" />
+    <mesh name="terrain_ramp_mesh" vertex="-0.65 1.55 -0.04 -0.65 3.35 -0.04 -0.65 3.35 0.25 -0.65 1.55 0 0.65 1.55 -0.04 0.65 3.35 -0.04 0.65 3.35 0.25 0.65 1.55 0" />
+  </asset>
+  <worldbody>
+    <geom name="terrain_stair_0" type="box" pos="1.700000 0.000000 0.025000" size="0.150000 0.650000 0.025000" material="terrain_stairs" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stair_1" type="box" pos="2.000000 0.000000 0.050000" size="0.150000 0.650000 0.050000" material="terrain_stairs" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stair_2" type="box" pos="2.300000 0.000000 0.075000" size="0.150000 0.650000 0.075000" material="terrain_stairs" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="d2_terrain_platform" type="box" pos="2.750000 0.000000 0.075000" size="0.300000 0.650000 0.075000" material="terrain_stairs" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stair_4" type="box" pos="3.200000 0.000000 0.050000" size="0.150000 0.650000 0.050000" material="terrain_stairs" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stair_5" type="box" pos="3.500000 0.000000 0.025000" size="0.150000 0.650000 0.025000" material="terrain_stairs" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_ramp" type="mesh" mesh="terrain_ramp_mesh" material="terrain_ramp" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_ramp_landing" type="box" pos="0.000000 3.650000 0.125000" size="0.650000 0.300000 0.125000" material="terrain_ramp" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_0_0" type="box" pos="-0.840000 -1.740000 0.018673" size="0.200000 0.180000 0.018673" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_0_1" type="box" pos="-0.420000 -1.740000 0.010077" size="0.200000 0.180000 0.010077" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_0_2" type="box" pos="0.000000 -1.740000 0.019815" size="0.200000 0.180000 0.019815" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_0_3" type="box" pos="0.420000 -1.740000 0.019820" size="0.200000 0.180000 0.019820" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_0_4" type="box" pos="0.840000 -1.740000 0.005218" size="0.200000 0.180000 0.005218" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_1_0" type="box" pos="-0.840000 -2.120000 0.020776" size="0.200000 0.180000 0.020776" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_1_1" type="box" pos="-0.420000 -2.120000 0.013672" size="0.200000 0.180000 0.013672" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_1_2" type="box" pos="0.000000 -2.120000 0.014223" size="0.200000 0.180000 0.014223" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_1_3" type="box" pos="0.420000 -2.120000 0.013222" size="0.200000 0.180000 0.013222" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_1_4" type="box" pos="0.840000 -2.120000 0.022954" size="0.200000 0.180000 0.022954" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_2_0" type="box" pos="-0.840000 -2.500000 0.009815" size="0.200000 0.180000 0.009815" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_2_1" type="box" pos="-0.420000 -2.500000 0.019810" size="0.200000 0.180000 0.019810" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_2_2" type="box" pos="0.000000 -2.500000 0.010883" size="0.200000 0.180000 0.010883" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_2_3" type="box" pos="0.420000 -2.500000 0.006088" size="0.200000 0.180000 0.006088" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_2_4" type="box" pos="0.840000 -2.500000 0.021951" size="0.200000 0.180000 0.021951" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_3_0" type="box" pos="-0.840000 -2.880000 0.011121" size="0.200000 0.180000 0.011121" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_3_1" type="box" pos="-0.420000 -2.880000 0.022785" size="0.200000 0.180000 0.022785" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_3_2" type="box" pos="0.000000 -2.880000 0.016598" size="0.200000 0.180000 0.016598" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_3_3" type="box" pos="0.420000 -2.880000 0.006902" size="0.200000 0.180000 0.006902" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_3_4" type="box" pos="0.840000 -2.880000 0.018075" size="0.200000 0.180000 0.018075" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_4_0" type="box" pos="-0.840000 -3.260000 0.011319" size="0.200000 0.180000 0.011319" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_4_1" type="box" pos="-0.420000 -3.260000 0.005905" size="0.200000 0.180000 0.005905" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_4_2" type="box" pos="0.000000 -3.260000 0.013846" size="0.200000 0.180000 0.013846" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_4_3" type="box" pos="0.420000 -3.260000 0.020350" size="0.200000 0.180000 0.020350" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_4_4" type="box" pos="0.840000 -3.260000 0.009380" size="0.200000 0.180000 0.009380" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_5_0" type="box" pos="-0.840000 -3.640000 0.021308" size="0.200000 0.180000 0.021308" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_5_1" type="box" pos="-0.420000 -3.640000 0.024791" size="0.200000 0.180000 0.024791" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_5_2" type="box" pos="0.000000 -3.640000 0.005138" size="0.200000 0.180000 0.005138" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_5_3" type="box" pos="0.420000 -3.640000 0.020323" size="0.200000 0.180000 0.020323" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_5_4" type="box" pos="0.840000 -3.640000 0.009283" size="0.200000 0.180000 0.009283" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_6_0" type="box" pos="-0.840000 -4.020000 0.018803" size="0.200000 0.180000 0.018803" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_6_1" type="box" pos="-0.420000 -4.020000 0.010810" size="0.200000 0.180000 0.010810" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_6_2" type="box" pos="0.000000 -4.020000 0.016431" size="0.200000 0.180000 0.016431" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_6_3" type="box" pos="0.420000 -4.020000 0.015317" size="0.200000 0.180000 0.015317" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_rough_6_4" type="box" pos="0.840000 -4.020000 0.020866" size="0.200000 0.180000 0.020866" material="terrain_rough" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_0_0" type="box" pos="-1.825000 -0.600000 0.020000" size="0.275000 0.275000 0.020000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_0_1" type="box" pos="-1.825000 0.000000 0.025000" size="0.275000 0.275000 0.025000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_0_2" type="box" pos="-1.825000 0.600000 0.030000" size="0.275000 0.275000 0.030000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_1_0" type="box" pos="-2.425000 -0.600000 0.025000" size="0.275000 0.275000 0.025000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_1_1" type="box" pos="-2.425000 0.000000 0.030000" size="0.275000 0.275000 0.030000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_1_2" type="box" pos="-2.425000 0.600000 0.020000" size="0.275000 0.275000 0.020000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_2_0" type="box" pos="-3.025000 -0.600000 0.030000" size="0.275000 0.275000 0.030000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_2_1" type="box" pos="-3.025000 0.000000 0.020000" size="0.275000 0.275000 0.020000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_2_2" type="box" pos="-3.025000 0.600000 0.025000" size="0.275000 0.275000 0.025000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_3_0" type="box" pos="-3.625000 -0.600000 0.020000" size="0.275000 0.275000 0.020000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_3_1" type="box" pos="-3.625000 0.000000 0.025000" size="0.275000 0.275000 0.025000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_3_2" type="box" pos="-3.625000 0.600000 0.030000" size="0.275000 0.275000 0.030000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_4_0" type="box" pos="-4.225000 -0.600000 0.025000" size="0.275000 0.275000 0.025000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_4_1" type="box" pos="-4.225000 0.000000 0.030000" size="0.275000 0.275000 0.030000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+    <geom name="terrain_stone_4_2" type="box" pos="-4.225000 0.600000 0.020000" size="0.275000 0.275000 0.020000" material="terrain_stones" friction="1.0 0.005 0.0001" group="0" />
+  </worldbody>
+</mujoco>

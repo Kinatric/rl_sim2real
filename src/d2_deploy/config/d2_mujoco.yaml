@@ -1,0 +1,62 @@
+# Pure MuJoCo joint coordinates; no motor offsets or direction signs.
+joint_names: [FL_hip_joint, FL_thigh_joint, FL_calf_joint, FR_hip_joint, FR_thigh_joint, FR_calf_joint, RL_hip_joint, RL_thigh_joint, RL_calf_joint, RR_hip_joint, RR_thigh_joint, RR_calf_joint]
+rest_pose_rad: [0.30, 1.10, -2.70, -0.30, 1.10, -2.70, 0.30, 1.10, -2.70, -0.30, 1.10, -2.70]
+stand_pose_rad: [0.00, 0.80, -1.50, 0.00, 0.80, -1.50, 0.00, 0.80, -1.50, 0.00, 0.80, -1.50]
+# Go2 SDK stand sequence with D2 poses and damping.
+# rest_pose_rad is the fixed preparation and lie-down target, not a recorded pose.
+prepare_seconds: 1.0
+# Quintic S curve: slow start and finish, zero endpoint velocity/acceleration.
+rise_seconds: 2.0
+# Continuous output -> quintic descent -> hold -> smooth unloading to damping.
+smooth_lie_down: true
+lie_seconds: 2.6
+lie_hold_seconds: 0.2
+lie_release_seconds: 0.8
+stand_kp: 60.0
+# Go2's Kd=5 oscillates in this 5 ms D2 torque loop; 1.5 was checked in simulation.
+stand_kd: 1.5
+passive_kd: 3.0
+# User-selected simulation torque ceiling; not a hardware continuous rating.
+torque_limit_nm: 36.0
+physics_dt: 0.005
+# No model is supplied. Key 1 remains unavailable; old policies are never loaded.
+policy_enabled: false
+# Reserved for the future policy contract; never infer it from stand_pose_rad.
+policy_reference_pose_rad: null
+
+# Shared hardware / pure MuJoCo velocity processing. Limits remain +/-2, +/-1, +/-2.
+velocity_control:
+  mode: ruckig  # Response v2 candidate; see validation report before deployment.
+  deceleration: [3.0, 1.5, 3.0]
+  acceleration_jerk: [5.0, 5.0, 10.0]
+  deceleration_jerk: [15.0, 7.5, 15.0]
+  stop_timeout_seconds: 1.000
+  acceleration: [0.5, 0.5, 1.0]
+  joystick_expo: [0.5, 0.5, 0.5]  # After deadzone; keyboard/navigation stay in physical units.
+  deceleration_seconds: 0.100
+  reverse_hold_seconds: 0.020
+  deadzone: 0.05
+  neutral_seconds: 0.100
+  pose_hold_seconds: 1.0
+# Current 31000 export. Verify the actual loaded bytes, independently of folder names.
+policy_sha256: a749be09cec7a10d73ae33d43076fe28ceccee38f102236317bde2085f07dc45
+
+# Shared adaptive descent; "legacy" restores the fixed wait/ReturnStand path.
+# Joint order: FL FR RL RR, hip/thigh/calf. Preparation rest_pose stays unchanged.
+lie_down:
+  mode: adaptive_ruckig
+  lie_pose_rad: [0.50, 1.10, -2.60, -0.50, 1.10, -2.60, 0.50, 1.10, -2.60, -0.50, 1.10, -2.60]
+  max_velocity: [0.6, 0.8, 0.9, 0.6, 0.8, 0.9, 0.6, 0.8, 0.9, 0.6, 0.8, 0.9]
+  max_acceleration: [1.2, 1.6, 1.8, 1.2, 1.6, 1.8, 1.2, 1.6, 1.8, 1.2, 1.6, 1.8]
+  max_jerk: [6.0, 8.0, 9.0, 6.0, 8.0, 9.0, 6.0, 8.0, 9.0, 6.0, 8.0, 9.0]
+  stable_joint_speed: 0.5
+  stable_gyro: 0.25
+  stable_tilt_rad: 0.2617993877991494
+  stable_seconds: 0.1
+  stable_timeout_seconds: 2.0
+  total_timeout_seconds: 12.0
+  joint_error_rad: 0.15
+  joint_speed_rad_s: 0.5
+  settle_seconds: 0.2
+  settle_timeout_seconds: 2.0
+  release_seconds: 0.8

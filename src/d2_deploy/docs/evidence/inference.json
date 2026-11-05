@@ -1,0 +1,16 @@
+{
+  "golden_cases": 160,
+  "max_abs_error": 1.23977661e-05,
+  "atol": 1e-05,
+  "rtol": 0.0001,
+  "repeat_runs": 100,
+  "repeat_max_diff": 0,
+  "model_load_and_startup_ms": 151.159619,
+  "latency_ms": {
+    "min": 1.216534,
+    "mean": 1.2428453,
+    "p50": 1.23695,
+    "p95": 1.273993,
+    "max": 1.317158
+  }
+}

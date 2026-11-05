@@ -1,0 +1,5 @@
+<mujoco model="d2_31500_flat_legacy_contact">
+  <include file="scene_flat.xml" />
+  <!-- Diagnostic baseline only: reproduces the contact solver from 9c967da. -->
+  <option cone="pyramidal" impratio="1" noslip_iterations="0" />
+</mujoco>

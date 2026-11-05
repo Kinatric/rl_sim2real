@@ -1,0 +1,13 @@
+[Unit]
+Description=Prepare D2 CAN interfaces without enabling motors
+After=systemd-udevd.service
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/sbin/d2-can-init
+RemainAfterExit=yes
+TimeoutStartSec=65
+
+[Install]
+WantedBy=multi-user.target

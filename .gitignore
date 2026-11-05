@@ -1,0 +1,16 @@
+/build/
+/install/
+/log/
+/library/inference_runtime/
+*.csv
+__pycache__/
+
+/library/sim_deps/
+/build_*/
+/install_*/
+/log_*/
+*.py[cod]
+
+/build-*/
+/install-*/
+/log-*/

@@ -1,0 +1,28 @@
+[Unit]
+Description=Wait for D2 gamepad Select to start or stop ROS control
+Wants=d2-can.service
+After=d2-can.service
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=exec
+User=navbot
+Group=navbot
+WorkingDirectory=/home/navbot/project/rl_sim2real
+RuntimeDirectory=d2-select-launcher
+RuntimeDirectoryMode=0750
+ExecStart=/usr/bin/python3 -B /home/navbot/project/rl_sim2real/scripts/select_d2_launcher.py
+LimitRTPRIO=80
+LimitMEMLOCK=infinity
+StandardInput=null
+StandardOutput=journal
+StandardError=inherit
+KillMode=mixed
+KillSignal=SIGINT
+TimeoutStopSec=25
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,9 @@
+atom_imu_node:
+  ros__parameters:
+    port: auto
+    baud: 2000000
+    topic: /imu/data
+    frame_id: base_link
+    publish_rate_hz: 200.0
+    data_timeout_ms: 20
+    mount_rpy: [0.0, 0.0, 3.141592653589793]

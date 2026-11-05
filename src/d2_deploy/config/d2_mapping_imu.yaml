@@ -1,0 +1,5 @@
+# Display-only mounting configuration. No calibration or motor parameter writes.
+# body_from_imu RPY, radians. Applied once, no initial attitude auto-zero.
+device: auto
+baud: 2000000
+mount_rpy: [0.0, 0.0, 3.141592653589793]

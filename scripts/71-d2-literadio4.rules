@@ -1,0 +1,3 @@
+# Only this paired Bluetooth transmitter; joydev's duplicate slider loses SD.
+ACTION=="add|change", SUBSYSTEM=="hidraw", KERNEL=="hidraw*", KERNELS=="0005:E502:BBAB.*", IMPORT{parent}="HID_*"
+ACTION=="add|change", SUBSYSTEM=="hidraw", ENV{HID_ID}=="0005:0000E502:0000BBAB", ENV{HID_UNIQ}=="28:05:a5:cd:24:d6", ENV{HID_NAME}=="BETAFPV Joystick", GROUP:="navbot", MODE:="0660", SYMLINK+="input/d2-literadio4"

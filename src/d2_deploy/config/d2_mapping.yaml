@@ -1,0 +1,20 @@
+# 2026-09-23: Removed the four historical +2*pi translations after hardware re-zeroing.
+# Original calibration offsets retained; startup turn alignment is RAM-only.
+# Display-only commissioning values; not the real controller's hardware.yaml.
+# Model q = direction * (mechPos - startup_turns*2*pi - offset_rad) / external_ratio.
+# Front directions/offset signs aligned with user-adjusted rear legs (2026-09-22).
+# Direction and external ratio still need physical verification; calibrated stays false.
+# Select one startup turn from URDF limits; never re-wrap running samples. Edit, then restart.
+joints:
+  - {name: FL_hip_joint, bus: can1, can_id: 1, direction: -1, offset_rad: 0.837758041, external_ratio: 1.0, calibrated: false}
+  - {name: FL_thigh_joint, bus: can1, can_id: 2, direction: -1, offset_rad: 2.923426497, external_ratio: 1.0, calibrated: false}
+  - {name: FL_calf_joint, bus: can1, can_id: 3, direction: -1, offset_rad: -2.722713633, external_ratio: 1.0, calibrated: false, feedback_tolerance_rad: 0.01}
+  - {name: FR_hip_joint, bus: can0, can_id: 1, direction: -1, offset_rad: -0.837758041, external_ratio: 1.0, calibrated: false}
+  - {name: FR_thigh_joint, bus: can0, can_id: 2, direction: 1, offset_rad: -2.923426497, external_ratio: 1.0, calibrated: false}
+  - {name: FR_calf_joint, bus: can0, can_id: 3, direction: 1, offset_rad: 2.722713633, external_ratio: 1.0, calibrated: false, feedback_tolerance_rad: 0.01}
+  - {name: RL_hip_joint, bus: can2, can_id: 1, direction: 1, offset_rad: -0.837758041, external_ratio: 1.0, calibrated: false}
+  - {name: RL_thigh_joint, bus: can2, can_id: 2, direction: -1, offset_rad: 4.494222824, external_ratio: 1.0, calibrated: false}
+  - {name: RL_calf_joint, bus: can2, can_id: 3, direction: -1, offset_rad: -2.722713633, external_ratio: 1.0, calibrated: false, feedback_tolerance_rad: 0.01}
+  - {name: RR_hip_joint, bus: can3, can_id: 1, direction: 1, offset_rad: 0.837758041, external_ratio: 1.0, calibrated: false}
+  - {name: RR_thigh_joint, bus: can3, can_id: 2, direction: 1, offset_rad: -4.494222824, external_ratio: 1.0, calibrated: false}
+  - {name: RR_calf_joint, bus: can3, can_id: 3, direction: 1, offset_rad: 2.722713633, external_ratio: 1.0, calibrated: false, feedback_tolerance_rad: 0.01}

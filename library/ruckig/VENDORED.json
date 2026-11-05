@@ -1,0 +1,6 @@
+{
+  "version": "0.15.3",
+  "archive_url": "https://codeload.github.com/pantor/ruckig/tar.gz/refs/tags/v0.15.3",
+  "archive_sha256": "949c8b0b3227cf3f71a9750126b2952ba3a7af43e3be85505a853ebd17671166",
+  "subset": "CMakeLists.txt, package.xml, LICENSE, README.md, include/, src/, cmake/; cloud disabled"
+}

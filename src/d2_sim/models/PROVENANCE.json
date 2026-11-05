@@ -1,0 +1,35 @@
+{
+  "physics_source": "src/d2_sim/tests/fixtures/training_d2.xml",
+  "physics_source_history": "Moved byte-for-byte from policy/d2_moe_cts_31500/training_d2.xml",
+  "physics_source_sha256": "253512acf38f663e88ac9dd2b7b8d8cd964fb759fd081b5a264350b60de94d56",
+  "visual_source": "D1_rl_sar/rl_sar/src/rl_sar_zoo/d2_description/mjcf/scene.xml",
+  "changes": [
+    "visual-only meshes/materials",
+    "ground/lights",
+    "12 gear=1 torque actuators"
+  ],
+  "total_mass_kg": 16.1086,
+  "visual_source_git_head": "89d2283ed32401fdcbf2be185624e7729528bf7e",
+  "mesh_sha256": {
+    "FL_calf.stl": "f4d1f9c265f16a740ece99a13650ac6f8d091d3cf057c99abe3ce619e22de971",
+    "FL_hip.stl": "90d5ee0df4d323787682d021f639caf1e7a5258a00c8b6a92320087df514335c",
+    "FL_thigh.stl": "facd9c24940938224c1f2c8cb947993c3f23644fdb95ad943e5f10d092e8300b",
+    "FR_calf.stl": "1c3da6ccf691f11d66cbec3ad06a79963c215afda2b56ac1c7085491498e3c71",
+    "FR_hip.stl": "e6a1913c9c6720e975fbf340a1e7be30188f1bd99f927b0443b4d382a203186e",
+    "FR_thigh.stl": "2864760fe33ca2d665df3ee7588f4d1679e6f50fd72ffddfee38cf8d2bc21d70",
+    "RL_calf.stl": "49b8be9f62c468768f248f3cad2263467ca365d1793bd3bd369669312fe4e4c6",
+    "RL_hip.stl": "69087eaec04b42bc90a75e01a1c5d8af55e8ff47b149392ae1b465d685f091bf",
+    "RL_thigh.stl": "1c28eb79541afccca6fcb439850232580049bab28d69c19ad29cb93f9754546a",
+    "RR_calf.stl": "06e7cd18ad9cd20084c14dd1f8daab3de881ae5ee7099090ad26f06ff0024294",
+    "RR_hip.stl": "3f7b771f24f13986fb83f3b649baa0903eeac50fd05bb4ffc927db81af77be2a",
+    "RR_thigh.stl": "5acaf973c7d5e50a0ffeaf874bf4c214b0eccf0a956070aa61ee01f7b08534cd",
+    "base.stl": "faceccd31f8ece740bc105523174a82bf7b699c6becaa9cddb90ea42b7aaade2"
+  },
+  "contact_solver": {
+    "cone": "elliptic",
+    "impratio": 10,
+    "noslip_iterations": 10,
+    "rationale": "Suppress soft-contact creep; fixed settings independent of commands. See TERRAIN_DRIFT.md."
+  },
+  "terrain_generator": "scripts/generate_sim_terrain.py (seed 31500)"
+}

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="d2">
+  <compiler angle="radian" />
+
+  <option timestep="0.005" gravity="0 0 -9.81" /><worldbody>
+    <body name="base">
+      <freejoint name="base_free" /><inertial pos="-1.6309501999999999e-05 -0.00021491560999999999 0.011210240999999999" mass="5.425" fullinertia="0.067298521395013189 0.032284597064986827 0.083640743655000002 -3.2120804793524077e-05 -7.3355412848611612e-06 -0.00029808784390150455" />
+      <geom name="base_body" size="0.1 0.138 0.057" pos="0 0 0.0175" quat="0.707107 0 0 0.707107" type="box" />
+      <body name="FL_hip" pos="0.1344 0.0465 0.0175" quat="0.5 -0.5 0.5 -0.5">
+        <inertial pos="0.0015196724 4.8337529999999998e-07 0.051967447999999999" mass="0.7737" fullinertia="0.00078955030490100004 0.00061571649839499995 0.00050393973538299995 7.8666453154200005e-08 -3.5769689563300001e-06 -2.6772601291000002e-07" />
+        <joint name="FL_hip_joint" pos="0 0 0" axis="0 0 1" range="-1.05 1.05" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+        <body name="FL_thigh" pos="-0.0935 0 0.059" quat="0.5 0.5 -0.5 -0.5">
+          <inertial pos="-0.026637253 -0.0023032528999999999 -0.021358242999999999" mass="1.6266" fullinertia="0.0019848933134099999 0.0077440130811300004 0.0074419704002099997 -0.00036554007441900002 0.0013292570712800001 0.000117630462008" />
+          <joint name="FL_thigh_joint" pos="0 0 0" axis="0 0 1" range="-1.57 3.49" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+          <geom name="FL_thigh_motor" size="0.046 0.02" pos="0 0 0.0095" type="cylinder" />
+          <geom name="FL_thigh_bar" size="0.1065 0.017 0.01225" pos="-0.1065 -0.008 0.0095" type="box" />
+          <body name="FL_calf" pos="-0.213 0 0.0271">
+            <inertial pos="-0.12717648355 0.0052194990217400003 -0.017604866304299999" mass="0.2013" fullinertia="4.04061405053e-05 0.00165942416863 0.0016790148825199999 9.0161309530300001e-06 -4.3384883062899998e-08 -6.0857166908599997e-09" />
+            <joint name="FL_calf_joint" pos="0 0 0" axis="0 0 1" range="-2.72 -0.84" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+            <geom name="FL_calf_upper" size="0.013 0.06" pos="-0.06 0.01 -0.0176" quat="0.703574 0.0705929 0.703574 -0.0705929" type="cylinder" />
+            <geom name="FL_calf_middle" size="0.011 0.0325" pos="-0.148 0.02 -0.0176" quat="0.706886 -0.0176758 0.706886 0.0176758" type="cylinder" />
+            <geom name="FL_calf_lower" size="0.0155 0.015" pos="-0.18745 0.00801333 -0.0176" quat="0.682423 -0.185198 0.682423 0.185198" type="cylinder" />
+            <body name="FL_foot" pos="-0.215476 0 -0.0176">
+              <inertial pos="0 0 0" mass="0.0693" fullinertia="1.1088e-05 1.1088e-05 1.1088e-05 0 0 0" />
+              <geom name="FL_foot_collision" size="0.022" pos="0.00247569 0 0" rgba="0.65 0.65 0.65 1" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="FR_hip" pos="0.1388 -0.0465 0.0175" quat="0.5 -0.5 0.5 -0.5">
+        <inertial pos="-0.0015196719999999999 4.8311484000000002e-07 0.049201279000000001" mass="0.7737" fullinertia="0.00080210436306500004 0.00062827053692099996 0.00050393975501999999 -7.8671941711299996e-08 8.6471999243100006e-06 -2.5783256962300001e-07" />
+        <joint name="FR_hip_joint" pos="0 0 0" axis="0 0 1" range="-1.05 1.05" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+        <body name="FR_thigh" pos="0.084 0 0.0546" quat="0.5 0.5 -0.5 -0.5">
+          <inertial pos="-0.026606968000000002 -0.0022904796 0.011870993" mass="1.6266" fullinertia="0.0019842440195599999 0.0077382914875900001 0.0074357575734600003 -0.00036003320329199999 -0.00133063900821 -0.000117206738317" />
+          <joint name="FR_thigh_joint" pos="0 0 0" axis="0 0 1" range="-1.57 3.49" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+          <geom name="FR_thigh_motor" size="0.046 0.02" pos="0 0 -0.019" type="cylinder" />
+          <geom name="FR_thigh_bar" size="0.1065 0.017 0.01225" pos="-0.1065 -0.008 -0.019" type="box" />
+          <body name="FR_calf" pos="-0.213 0 -0.0366">
+            <inertial pos="-0.12718174441999999 0.0052331491304299996 0.017605925000000001" mass="0.2013" fullinertia="4.0379981554299998e-05 0.00165716715278 0.0016767423533600001 9.0605641087600003e-06 5.0773145312299999e-08 7.0605255730600001e-09" />
+            <joint name="FR_calf_joint" pos="0 0 0" axis="0 0 1" range="-2.72 -0.84" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+            <geom name="FR_calf_upper" size="0.013 0.06" pos="-0.06 0.01 0.0176" quat="0.703574 0.0705929 0.703574 -0.0705929" type="cylinder" />
+            <geom name="FR_calf_middle" size="0.011 0.0325" pos="-0.148 0.02 0.0176" quat="0.706886 -0.0176758 0.706886 0.0176758" type="cylinder" />
+            <geom name="FR_calf_lower" size="0.0155 0.015" pos="-0.18745 0.00801333 0.0176" quat="0.682423 -0.185198 0.682423 0.185198" type="cylinder" />
+            <body name="FR_foot" pos="-0.215476 0 0.0176">
+              <inertial pos="0 0 0" mass="0.0693" fullinertia="1.1088e-05 1.1088e-05 1.1088e-05 0 0 0" />
+              <geom name="FR_foot_collision" size="0.022" pos="0.00247569 0 0" rgba="0.65 0.65 0.65 1" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="RL_hip" pos="-0.1348 0.0465 0.0175" quat="0.5 -0.5 0.5 -0.5">
+        <inertial pos="0.0015196719999999999 -1.8739327e-06 -0.053201274" mass="0.7737" fullinertia="0.00080210451034299995 0.00062827067438100005 0.00050393976483899998 -6.2982301309999998e-08 8.6472050299500003e-06 -2.7158007967400002e-07" />
+        <joint name="RL_hip_joint" pos="0 0 0" axis="0 0 1" range="-1.05 1.05" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+        <body name="RL_thigh" pos="-0.084 0 -0.0586" quat="0.5 0.5 -0.5 -0.5">
+          <inertial pos="-0.026693036999999999 -0.0023224849 -0.011845646" mass="1.6266" fullinertia="0.0019848869191900001 0.0077575843097399998 0.0074547571589000002 -0.00036352900226900001 0.00133229735495 0.000115715841629" />
+          <joint name="RL_thigh_joint" pos="0 0 0" axis="0 0 1" range="-0.52 4.54" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+          <geom name="RL_thigh_motor" size="0.046 0.02" pos="0 0 0.019" type="cylinder" />
+          <geom name="RL_thigh_bar" size="0.1065 0.017 0.01225" pos="-0.1065 -0.008 0.019" type="box" />
+          <body name="RL_calf" pos="-0.213 0 0.0366">
+            <inertial pos="-0.12717648355 0.0052194968478300003 -0.017604867391299999" mass="0.2013" fullinertia="4.04061277423e-05 0.0016594242561499999 0.0016790149704099999 9.0161633955899996e-06 -4.3381583479400002e-08 -6.0853019212000004e-09" />
+            <joint name="RL_calf_joint" pos="0 0 0" axis="0 0 1" range="-2.72 -0.84" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+            <geom name="RL_calf_upper" size="0.013 0.06" pos="-0.06 0.01 -0.0176" quat="0.703574 0.0705929 0.703574 -0.0705929" type="cylinder" />
+            <geom name="RL_calf_middle" size="0.011 0.0325" pos="-0.148 0.02 -0.0176" quat="0.706886 -0.0176758 0.706886 0.0176758" type="cylinder" />
+            <geom name="RL_calf_lower" size="0.0155 0.015" pos="-0.18745 0.00801333 -0.0176" quat="0.682423 -0.185198 0.682423 0.185198" type="cylinder" />
+            <body name="RL_foot" pos="-0.215476 0 -0.0176">
+              <inertial pos="0 0 0" mass="0.0693" fullinertia="1.1088e-05 1.1088e-05 1.1088e-05 0 0 0" />
+              <geom name="RL_foot_collision" size="0.022" pos="0.00247569 0 0" rgba="0.65 0.65 0.65 1" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="RR_hip" pos="-0.1344 -0.0465 0.0175" quat="0.5 -0.5 0.5 -0.5">
+        <inertial pos="-0.0015196719999999999 -1.8739268e-06 -0.051967444000000002" mass="0.7737" fullinertia="0.00078955043254200002 0.00061571659658000001 0.00050393976483899998 6.2982407350099994e-08 -3.5769688581499999e-06 -2.6466962299100002e-07" />
+        <joint name="RR_hip_joint" pos="0 0 0" axis="0 0 1" range="-1.05 1.05" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+        <body name="RR_thigh" pos="0.084 0 -0.059" quat="0.5 0.5 -0.5 -0.5">
+          <inertial pos="-0.025597478999999999 -0.0023392201 0.012375944999999999" mass="1.6266" fullinertia="0.0019897216230999998 0.0076193098482199998 0.0073365015440300003 -0.00037677154549699998 -0.0013008124366300001 -0.000118759625292" />
+          <joint name="RR_thigh_joint" pos="0 0 0" axis="0 0 1" range="-0.52 4.54" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+          <geom name="RR_thigh_motor" size="0.046 0.02" pos="0 0 -0.019" type="cylinder" />
+          <geom name="RR_thigh_bar" size="0.1065 0.017 0.01225" pos="-0.1065 -0.008 -0.019" type="box" />
+          <body name="RR_calf" pos="-0.213 0 -0.0366">
+            <inertial pos="-0.12718174441999999 0.0052331476086999998 0.017605926086999998" mass="0.2013" fullinertia="4.0379970432800003e-05 0.00165716715278 0.00167674235361 9.0606052683099998e-06 5.0769106078100001e-08 7.0605519145199998e-09" />
+            <joint name="RR_calf_joint" pos="0 0 0" axis="0 0 1" range="-2.72 -0.84" actuatorfrcrange="-36 36" damping="0.001" frictionloss="0.01" />
+            <geom name="RR_calf_upper" size="0.013 0.06" pos="-0.06 0.01 0.0176" quat="0.703574 0.0705929 0.703574 -0.0705929" type="cylinder" />
+            <geom name="RR_calf_middle" size="0.011 0.0325" pos="-0.148 0.02 0.0176" quat="0.706886 -0.0176758 0.706886 0.0176758" type="cylinder" />
+            <geom name="RR_calf_lower" size="0.0155 0.015" pos="-0.18745 0.00801333 0.0176" quat="0.682423 -0.185198 0.682423 0.185198" type="cylinder" />
+            <body name="RR_foot" pos="-0.215476 0 0.0176">
+              <inertial pos="0 0 0" mass="0.0693" fullinertia="1.1088e-05 1.1088e-05 1.1088e-05 0 0 0" />
+              <geom name="RR_foot_collision" size="0.022" pos="0.00247569 0 0" rgba="0.65 0.65 0.65 1" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

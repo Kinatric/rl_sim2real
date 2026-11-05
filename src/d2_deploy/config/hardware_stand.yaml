@@ -1,0 +1,46 @@
+# 2026-09-23: Removed the four historical +2*pi translations after hardware re-zeroing.
+# Original calibration offsets retained; no automatic wrapping or hardware parameter changes.
+# No-policy hardware stand. Calibration copied from d2_mapping.yaml.
+# User confirmed all 12 joint directions, zero offsets and angle scale on 2026-09-22.
+# Firmware, physical limits, IMU and watchdog verification are separate.
+control_profile: stand_only
+mapping_verified: true
+mapping_verification: user_confirmed_all_12_20260922
+schema_version: 2
+simulation: false
+commissioned: false
+policy_contract: d2_policy_contract.yaml
+require_model_qualification: false
+host_can_id: 0
+bitrate: 1000000
+command_hz: 200
+real_time: {motor_cpu: 4, policy_cpu: 5, motor_priority: 60, can_rx_cpu: 6, can_rx_priority: 70, imu_cpu: 7, imu_priority: 65}
+input: {require_joystick: false}
+safety:
+  active_torque_limit_nm: 36
+  transition_torque_limit_nm: 36
+  # Host stops all motors when any motor feedback reaches 120 C.
+  temperature_limit_c: 120
+  tilt_limit_rad: 0.7853981633974483
+  tilt_duration_ms: 100
+  action_timeout_ms: 60
+  watchdog_verified: false
+imu:
+  device: auto
+  baud: 2000000
+  calibrated: false
+  mount_rpy: [0.0, 0.0, 3.141592653589793]
+joints:
+  - {name: FL_hip_joint, bus: can1, can_id: 1, firmware: null, direction: -1, offset_rad: 0.837758041, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: FL_thigh_joint, bus: can1, can_id: 2, firmware: null, direction: -1, offset_rad: 2.923426497, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: FL_calf_joint, bus: can1, can_id: 3, firmware: null, direction: -1, offset_rad: -2.722713633, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: FR_hip_joint, bus: can0, can_id: 1, firmware: null, direction: -1, offset_rad: -0.837758041, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: FR_thigh_joint, bus: can0, can_id: 2, firmware: null, direction: 1, offset_rad: -2.923426497, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: FR_calf_joint, bus: can0, can_id: 3, firmware: null, direction: 1, offset_rad: 2.722713633, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: RL_hip_joint, bus: can2, can_id: 1, firmware: null, direction: 1, offset_rad: -0.837758041, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: RL_thigh_joint, bus: can2, can_id: 2, firmware: null, direction: -1, offset_rad: 4.494222824, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: RL_calf_joint, bus: can2, can_id: 3, firmware: null, direction: -1, offset_rad: -2.722713633, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: RR_hip_joint, bus: can3, can_id: 1, firmware: null, direction: 1, offset_rad: 0.837758041, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: RR_thigh_joint, bus: can3, can_id: 2, firmware: null, direction: 1, offset_rad: -4.494222824, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+  - {name: RR_calf_joint, bus: can3, can_id: 3, firmware: null, direction: 1, offset_rad: 2.722713633, external_ratio: 1, hard_lower_rad: null, hard_upper_rad: null, soft_lower_rad: null, soft_upper_rad: null, max_velocity_rad_s: null, watchdog_verified: null}
+configuration_status: draft_pending_physical_calibration_imu_watchdog
