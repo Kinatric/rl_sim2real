@@ -1,6 +1,6 @@
 # D2 Field Operations: From Power-On to Exit
 
-[Documentation Index](README.md) · [Controller Buttons](GAMEPAD_CN.md) · [Log Troubleshooting](TROUBLESHOOTING_CN.md)
+[Documentation Index](README.md) · [Controller Buttons](GAMEPAD.md) · [Log Troubleshooting](TROUBLESHOOTING.md)
 
 Applies to deployed board 138. Initial installation, parameter changes, and motor calibration belong to maintenance procedures; daily startup requires neither rebuilding nor repeating zero-position / CAN ID setup.
 
@@ -25,7 +25,7 @@ At boot, the launcher only listens for controller input; it does not automatical
 
 The current service uses `auto`: Xbox/TGZ has priority, with LiteRadio 4 as fallback. Use `Auto input selection` and `Auto control owner fixed for this run` logs as the authority. Each session retains the same controller until cleanup completes.
 
-If an Xbox wireless controller is off but its USB receiver still appears available, it may retain priority. Do not infer a switch from the controller's appearance alone. See [Automatic Selection](GAMEPAD_CN.md#auto).
+If an Xbox wireless controller is off but its USB receiver still appears available, it may retain priority. Do not infer a switch from the controller's appearance alone. See [Automatic Selection](GAMEPAD.md#auto).
 
 ## 3. Start, Stand Up, and Enter RL
 
@@ -42,7 +42,7 @@ The following buttons start real hardware control. Startup checks may enable mot
 
 Early A presses are not queued; release and press again after Ready. LiteRadio startup does not require centered motion sticks, but entering RL does. Right-stick throttle is excluded from control and centering checks. Stand-only mode cannot enter RL.
 
-Before enabling motors, battery protection requires two consecutive fresh valid samples with SOC ≥8%; missing or insufficient data rejects startup. See [Battery Protection](BATTERY_PROTECTION_CN.md) for runtime behavior. `req/applied` means requested velocity and policy input, not measured robot velocity.
+Before enabling motors, battery protection requires two consecutive fresh valid samples with SOC ≥8%; missing or insufficient data rejects startup. See [Battery Protection](BATTERY_PROTECTION.md) for runtime behavior. `req/applied` means requested velocity and policy input, not measured robot velocity.
 
 ## 4. Lie Down and Exit
 
@@ -59,7 +59,7 @@ For a full exit, press and release Xbox Select again, or switch LiteRadio SA off
 | `Native cleanup confirmed; report=...` | Launcher successfully verified this exit result |
 | `waiting for a NEW ...` | Waiting again; restarting requires a new button action |
 
-The current report path is shown by `report=...`, usually under `~/deployment-logs/d2-select-launcher/exit-*.txt`. For anomalies or missing reports, follow [Unconfirmed Exit](TROUBLESHOOTING_CN.md#exit). Software motion completion does not replace field observation of ground contact and body support.
+The current report path is shown by `report=...`, usually under `~/deployment-logs/d2-select-launcher/exit-*.txt`. For anomalies or missing reports, follow [Unconfirmed Exit](TROUBLESHOOTING.md#exit). Software motion completion does not replace field observation of ground contact and body support.
 
 ## 5. Faults or Damping Requests
 
@@ -69,4 +69,4 @@ In fault damping, exit through the current launcher's Select / SA. For manually 
 
 ## 6. Manual Keyboard Control
 
-See [ROS2](ROS2_CN.md) for manual entry points and ROS parameters. Keyboard `0` stands up, `1` enters RL, `9` lies down, `P` enables damping, WASD/QE adjusts velocity, Space zeros it, and N toggles navigation. x/Esc/Ctrl+C performs exit cleanup without promising completion of a normal lie-down trajectory.
+See [ROS2](ROS2.md) for manual entry points and ROS parameters. Keyboard `0` stands up, `1` enters RL, `9` lies down, `P` enables damping, WASD/QE adjusts velocity, Space zeros it, and N toggles navigation. x/Esc/Ctrl+C performs exit cleanup without promising completion of a normal lie-down trajectory.

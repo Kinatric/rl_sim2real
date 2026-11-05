@@ -1,6 +1,6 @@
 # D2 ROS2 Single-Node Control
 
-[Documentation Index](README.md) · [Daily Operations](OPERATIONS_CN.md) · [Controllers](GAMEPAD_CN.md) · [Logs and Troubleshooting](TROUBLESHOOTING_CN.md)
+[Documentation Index](README.md) · [Daily Operations](OPERATIONS.md) · [Controllers](GAMEPAD.md) · [Logs and Troubleshooting](TROUBLESHOOTING.md)
 
 Use the manual real-hardware entries below only after existing control exits, STOP/restoration is confirmed, and unintended background startup is prevented. Comments distinguish logs, software simulation, and hardware commands.
 
@@ -62,7 +62,7 @@ There is no automatic service restart, runtime bus recovery, or interface-down a
 
 The currently installed service uses `scripts/select_d2_launcher.py --joystick-profile auto`, loads ROS once at startup, and directly exec-bridges to native ROS control after controller input. It does not spawn a new ROS launch wrapper per operation.
 
-See [Controllers](GAMEPAD_CN.md) and [Field Operations](OPERATIONS_CN.md) for complete mappings, selection, readiness, and exit. Normal Select / SA requests perform controlled lie-down/exit; ordinary Passive cleans up directly; startup is canceled. Ctrl+C, input faults, and hardware protection can interrupt this path without guaranteeing lie-down completion.
+See [Controllers](GAMEPAD.md) and [Field Operations](OPERATIONS.md) for complete mappings, selection, readiness, and exit. Normal Select / SA requests perform controlled lie-down/exit; ordinary Passive cleans up directly; startup is canceled. Ctrl+C, input faults, and hardware protection can interrupt this path without guaranteeing lie-down completion.
 
 Current service auto-selection differs from new-installer defaults: omitted script profile defaults to xbox; manual ROS launch accepts only xbox / literadio4, not auto. After reinstalling the launcher, inspect final ExecStart/drop-ins with `systemctl cat d2-select-launcher.service`; maintenance procedures are in the controller guide.
 
@@ -73,7 +73,7 @@ systemctl cat d2-select-launcher.service
 journalctl -u d2-select-launcher.service -f
 ```
 
-Launcher reports: `~/deployment-logs/d2-select-launcher/exit-*.txt`. An active service does not mean hardware readiness. After installed configuration changes, restart the listener to reload its environment only while control is stopped. See [Troubleshooting](TROUBLESHOOTING_CN.md) for logs, raw output, and unconfirmed exits.
+Launcher reports: `~/deployment-logs/d2-select-launcher/exit-*.txt`. An active service does not mean hardware readiness. After installed configuration changes, restart the listener to reload its environment only while control is stopped. See [Troubleshooting](TROUBLESHOOTING.md) for logs, raw output, and unconfirmed exits.
 
 ## Parameters
 
@@ -85,7 +85,7 @@ Launcher reports: `~/deployment-logs/d2-select-launcher/exit-*.txt`. An active s
 | `sys_joystick_device` | Empty by default; profile selects `/dev/input/d2-gamepad` or `/dev/input/d2-literadio4`; explicit override supported |
 | `test` / `simulate` / `simulate_rt` / `check_config` | All false; simulate_rt requires simulate |
 | `duration_s` | 0 means unlimited duration |
-| `config` / `motion_config` / `mapping_config` / `policy_bundle` | Empty lets the bridge choose installed configuration/model; current default motion is `d2_motion_v1.yaml`, see [Baseline](CURRENT_STATE_CN.md) |
+| `config` / `motion_config` / `mapping_config` / `policy_bundle` | Empty lets the bridge choose installed configuration/model; current default motion is `d2_motion_v1.yaml`, see [Baseline](CURRENT_STATE.md) |
 | `csv_output` | Explicit CSV path; empty RL uses deployment-logs, empty stand writes no CSV |
 | `events` / `fault` | Software simulation only, for offline acceptance |
 
@@ -97,7 +97,7 @@ Keyboard reads control-terminal `/dev/tty`, supporting SSH -t and tmux without x
 Retains 0, 1, 9, P, WASD/QE, Space, x/Esc; controller retains A, B, RB+Up, LB+X, and stick mapping.
 Keyboard N or release of Xbox X alone toggles navigation. X confirmation waits for release so both X→LB and LB→X trigger damping only.
 
-LiteRadio 4 has no navigation toggle. Manual mode is default; receiving Twist neither stands up, enters RL, nor selects navigation. Navigation applies x/y/yaw only in RL, sharing keyboard/controller target limits ±2 m/s, ±1 m/s, ±2 rad/s. Smoothing uses the current motion configuration's `velocity_control`; see [Velocity Processing](VELOCITY_CONTROL_CN.md).
+LiteRadio 4 has no navigation toggle. Manual mode is default; receiving Twist neither stands up, enters RL, nor selects navigation. Navigation applies x/y/yaw only in RL, sharing keyboard/controller target limits ±2 m/s, ±1 m/s, ±2 rad/s. Smoothing uses the current motion configuration's `velocity_control`; see [Velocity Processing](VELOCITY_CONTROL.md).
 Switching clears old targets; RL entry also waits for new external input. During navigation, manual velocity keys/sticks do not override external velocity; stand-up, return-to-stand, lie-down, damping, and exit remain available.
 Twist freshness uses receiver monotonic time; non-finite values are invalid commands. After 300 ms without updates, targets zero and existing deceleration/ReturnStand returns to Stand. An already requested lie-down is not overwritten. Input remains locked; resumed publication does not automatically take over. Re-enable via N/X, then enter RL with 1/RB+Up. P enters existing damping and exits navigation.
 

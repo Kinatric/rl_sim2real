@@ -1,6 +1,6 @@
 # Current Onboard Baseline and Validation Scope
 
-[Documentation Index](README.md) · [Field Operations](OPERATIONS_CN.md)
+[Documentation Index](README.md) · [Field Operations](OPERATIONS.md)
 
 Verified on 2026-10-15. Device: `192.168.0.138`; source directory: `/home/navbot/project/rl_sim2real`; Git HEAD at verification: `1884b1b`. Source commits, installed files, and machine service configuration are three distinct layers; HEAD alone does not represent the entire deployment state.
 

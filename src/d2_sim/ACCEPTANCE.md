@@ -2,7 +2,7 @@
 
 > Historical acceptance record: old model paths, hashes, and test results below apply only to the version at that time. Only d2_active is currently shipped; this record is not current acceptance evidence.
 
-> This page records initial integration at 9c967da. See [TERRAIN_DRIFT.md](TERRAIN_DRIFT.md) for later terrain corrections. Models, link arrangements, and results apply only to the historical version; see the [Baseline](../d2_deploy/docs/CURRENT_STATE_CN.md) for the current onboard model.
+> This page records initial integration at 9c967da. See [TERRAIN_DRIFT.md](TERRAIN_DRIFT.md) for later terrain corrections. Models, link arrangements, and results apply only to the historical version; see the [Baseline](../d2_deploy/docs/CURRENT_STATE.md) for the current onboard model.
 
 Date: 2026-10-02. Integration builds and runs, but full acceptance still has one physical-tracking failure and some window interactions awaiting manual confirmation. It is not marked fully passed.
 

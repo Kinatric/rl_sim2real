@@ -2,7 +2,7 @@
 
 The 2026-10-08 [Controller Response V2 Comparison](../d2_deploy/docs/RESPONSE_V2_20261008.md) retains the first implementation as a baseline. Both versions are operated after the target command has remained stable for at least 1 second, recording the start of body settling and the time at which it is confirmed separately.
 
-Standalone WSL/Linux simulation uses MuJoCo 3.3.7 and ONNX Runtime 1.22.0 CPU, reusing the lightweight project's D2 input processing, control state machine, joint-target protection, and active policy. The policy is identified by the SHA256 in the selected configuration; see the [Baseline](../d2_deploy/docs/CURRENT_STATE_CN.md) for the current onboard identity. ROS is not required. The simulation process does not open CAN, serial ports, or connections to the onboard system.
+Standalone WSL/Linux simulation uses MuJoCo 3.3.7 and ONNX Runtime 1.22.0 CPU, reusing the lightweight project's D2 input processing, control state machine, joint-target protection, and active policy. The policy is identified by the SHA256 in the selected configuration; see the [Baseline](../d2_deploy/docs/CURRENT_STATE.md) for the current onboard identity. ROS is not required. The simulation process does not open CAN, serial ports, or connections to the onboard system.
 
 ## Build and Launch
 
@@ -66,7 +66,7 @@ CTest includes download/cache/failure protection, model loading, 160 ONNX refere
 
 See [ACCEPTANCE.md](ACCEPTANCE.md) for the initial integration record, and [TERRAIN_DRIFT.md](TERRAIN_DRIFT.md) and `evidence/` for historical 31500 terrain and drift records.
 
-See [Velocity Control](../d2_deploy/docs/VELOCITY_CONTROL_CN.md) for current input processing, parameters, and regression commands.
+See [Velocity Control](../d2_deploy/docs/VELOCITY_CONTROL.md) for current input processing, parameters, and regression commands.
 See [Response V2 Validation](../d2_deploy/docs/RESPONSE_V2_20261008.md) for the new-version comparison and all failing conditions.
 The `velocity_dynamics` CTest reports dynamics failures as failures; `--quick` does not replace the full matrix. Full-scope acceptance testing on the real robot remains incomplete.
 

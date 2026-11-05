@@ -1,6 +1,6 @@
 # V2 Per-Case Failure Records (2026-10-08)
 
-> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS_CN.md) for current procedures and the [Onboard Baseline](CURRENT_STATE_CN.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
+> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS.md) for current procedures and the [Onboard Baseline](CURRENT_STATE.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
 
 All failures are retained without relaxing original physical criteria. Common old/new comparisons use the same release times. The full high-speed matrix has different startup duration from older historical reports; no per-case new/fixed claims are inferred from that comparison.
 

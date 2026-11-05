@@ -1,6 +1,6 @@
 # D2 Controllers: Xbox / LiteRadio 4
 
-[Field Operations](OPERATIONS_CN.md) · [Log Troubleshooting](TROUBLESHOOTING_CN.md) · [Current Configuration and Validation Scope](CURRENT_STATE_CN.md)
+[Field Operations](OPERATIONS.md) · [Log Troubleshooting](TROUBLESHOOTING.md) · [Current Configuration and Validation Scope](CURRENT_STATE.md)
 
 ## Xbox / TGZ
 
@@ -17,7 +17,7 @@ For daily use, the background launcher listens for Select using fixed alias `/de
 | Left stick forward/back / left/right | Forward/back / lateral velocity |
 | Right stick left/right | Yaw velocity |
 
-Before startup, center sticks/D-pad and release other buttons. After `Gamepad input initialized`, battery/hardware checks are still running. Wait for `Ready for A`, then release and press A anew. See [Field Operations](OPERATIONS_CN.md) for stand/lie and exit steps.
+Before startup, center sticks/D-pad and release other buttons. After `Gamepad input initialized`, battery/hardware checks are still running. Wait for `Ready for A`, then release and press A anew. See [Field Operations](OPERATIONS.md) for stand/lie and exit steps.
 
 USB removal, unrecoverable read errors, button-queue overflow, or reader-heartbeat timeout trigger exit handling. An unmoving stick is not communication loss; if a USB receiver still emulates a healthy device, this cannot establish that the wireless transmitter is online. USB unplug tests are not wireless-link-loss acceptance.
 
@@ -36,7 +36,7 @@ ros2 launch rl_sar rl_real_d2_headless.launch.py test:=true check_config:=true
 ros2 launch rl_sar rl_real_d2_headless.launch.py mode:=stand simulate:=true duration_s:=30
 ```
 
-See [ROS2 Parameters](ROS2_CN.md) for manual hardware launch. Follow [Fault Recovery](TROUBLESHOOTING_CN.md#recovery) for CAN initialization; never reconfigure interfaces during motion.
+See [ROS2 Parameters](ROS2.md) for manual hardware launch. Follow [Fault Recovery](TROUBLESHOOTING.md#recovery) for CAN initialization; never reconfigure interfaces during motion.
 
 <a id="auto"></a>
 
@@ -149,6 +149,6 @@ Fault damping still responds to SA exit or input failure, performing STOP and co
 
 ## Software Validation and Historical Materials
 
-Software replay/native integration establish only their simulated scenarios, not wireless-loss, motor-connected, or body-support acceptance. See this page's LiteRadio section and [ROS2 Offline Acceptance](ROS2_CN.md) for test entries.
+Software replay/native integration establish only their simulated scenarios, not wireless-loss, motor-connected, or body-support acceptance. See this page's LiteRadio section and [ROS2 Offline Acceptance](ROS2.md) for test entries.
 
-USB-controller deployment evidence from 2026-10-05 remains at `/home/navbot/deployment-logs/gamepad-20261005/`. One-off `rollback_gamepad.py` was deleted and is not a current rollback entry. See [Deployment](DEPLOYMENT_CN.md) for maintenance rollback.
+USB-controller deployment evidence from 2026-10-05 remains at `/home/navbot/deployment-logs/gamepad-20261005/`. One-off `rollback_gamepad.py` was deleted and is not a current rollback entry. See [Deployment](DEPLOYMENT.md) for maintenance rollback.

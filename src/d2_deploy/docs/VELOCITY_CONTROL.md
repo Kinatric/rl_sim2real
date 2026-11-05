@@ -6,7 +6,7 @@ Implementation: `include/d2/velocity_control.hpp` and `include/d2/velocity_input
 
 ## Configuration and Behavior
 
-This section records Response V2 parameters. The current onboard bridge defaults to `config/d2_motion_v1.yaml`; standalone simulation and explicit overrides may use `config/d2_mujoco.yaml`. See the [Current Baseline](CURRENT_STATE_CN.md) for actual entry points and hashes. Parameters are validated at startup, not hot-reloaded; historical values below do not replace the effective configuration.
+This section records Response V2 parameters. The current onboard bridge defaults to `config/d2_motion_v1.yaml`; standalone simulation and explicit overrides may use `config/d2_mujoco.yaml`. See the [Current Baseline](CURRENT_STATE.md) for actual entry points and hashes. Parameters are validated at startup, not hot-reloaded; historical values below do not replace the effective configuration.
 
 | Item | Default |
 |---|---|

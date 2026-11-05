@@ -1,6 +1,6 @@
 # Low-Battery Protection Deployment and Acceptance (2026-10-08)
 
-> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS_CN.md) for current procedures and the [Onboard Baseline](CURRENT_STATE_CN.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
+> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS.md) for current procedures and the [Onboard Baseline](CURRENT_STATE.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
 
 ## Delivery Status
 

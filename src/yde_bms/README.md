@@ -119,4 +119,4 @@ The schematic in the RAR archive and the separate screenshot label 485+/485- opp
 The initial read-only probe on 2026-10-07 confirmed communication at 9600/8N1/address 1/04. The physical device reported 12 cells in series,
 design/full-charge capacity of 3 Ah, and one NTC channel, and supported all nine extended registers. The 16-cell requirement in the documentation
 must not be used as the configuration for this device. Measurements vary with battery state; see the
-[Implementation and Acceptance Record](ACCEPTANCE_CN.md).
+[Implementation and Acceptance Record](ACCEPTANCE.md).

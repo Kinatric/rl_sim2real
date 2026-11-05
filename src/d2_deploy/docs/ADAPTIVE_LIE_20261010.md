@@ -1,6 +1,6 @@
 # D2 Current-Posture Adaptive Lie-Down: Implementation and Acceptance
 
-> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS_CN.md) for current procedures and the [Onboard Baseline](CURRENT_STATE_CN.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
+> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS.md) for current procedures and the [Onboard Baseline](CURRENT_STATE.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
 
 Date: 2026-10-10. Default `lie_down.mode: adaptive_ruckig`. Implemented and verified with isolated builds, software regression, and MuJoCo. No real-robot motion was started. Software success does not establish field-motion acceptance.
 

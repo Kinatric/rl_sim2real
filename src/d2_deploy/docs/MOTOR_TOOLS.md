@@ -9,7 +9,7 @@ This documents tool usage only. Offline-test success does not mean actual motors
 
 ## Field Procedure
 
-[Documentation Index](README.md) · [Log Troubleshooting](TROUBLESHOOTING_CN.md) · [Zeroing](#zero) · [CAN ID Setup](#can-id)
+[Documentation Index](README.md) · [Log Troubleshooting](TROUBLESHOOTING.md) · [Zeroing](#zero) · [CAN ID Setup](#can-id)
 
 1. For new motors without assigned IDs, first use the batch ID procedure below. Correct existing IDs need no rewriting for daily startup.
 2. Exit current control normally and verify this run's `stopped=1 parameters_restored=1`; ensure no other control/calibration process exists. To prevent accidental startup, stop the listener after it becomes idle: `sudo systemctl stop d2-select-launcher.service`.
@@ -86,7 +86,7 @@ Success requires `passed=true`, `final_stop_confirmed=true`, and every motor `st
 | `passed=true`, `final_stop_confirmed=true`, all `zero_verified` | Check software offsets/directions against the reference pose before resuming |
 | `zero_send_pending_or_uncertain` | Preserve logs and verify current position/identity first; do not blindly resend |
 | Identity mismatch or failed mode/voltage/stationary check | Resolve the specific error; do not bypass checks to force zeroing |
-| Final STOP unconfirmed or interface cleanup abnormal | Follow [Unconfirmed Exit](TROUBLESHOOTING_CN.md#exit); suspend motion |
+| Final STOP unconfirmed or interface cleanup abnormal | Follow [Unconfirmed Exit](TROUBLESHOOTING.md#exit); suspend motion |
 
 Hardware zeroing changes the reading reference. Existing `offset_rad`, `direction`, joint limits, and acceptance flags do not change automatically. Motor zero is not model-joint zero. After zeroing, verify software offsets against the original reference pose and restart control.
 

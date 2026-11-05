@@ -1,8 +1,8 @@
 # D2 Deployment Acceptance Record (2026-09-30)
 
-> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS_CN.md) for current procedures and the [Onboard Baseline](CURRENT_STATE_CN.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
+> Historical record: results, parameters, and commands apply to the dates and scenarios recorded here. See [Field Operations](OPERATIONS.md) for current procedures and the [Onboard Baseline](CURRENT_STATE.md) for current configuration and validation scope. Original acceptance conclusions are retained, not presented as current full-scope acceptance.
 
-> Historical record: this document retains initial deployment results from 2026-09-30. Kernel state and test data apply only to that version. See [Real-Time Optimization](REALTIME_CN.md) for the current RT system and merged CAN / IMU changes.
+> Historical record: this document retains initial deployment results from 2026-09-30. Kernel state and test data apply only to that version. See [Real-Time Optimization](REALTIME.md) for the current RT system and merged CAN / IMU changes.
 
 Deployment target: `navbot@192.168.0.172:/home/navbot/project/rl_sim2real`.
 Current branch: `main` (`rk3576-d2-bridge` at acceptance). See `evidence/source-manifest.json` for pinned source commits and SHA256.
@@ -76,4 +76,4 @@ Initial deployment IMU and read-only CAN measurements are retained at:
 `logs/imu-readonly.json`, IMU logs, and read-only CAN records in this document refer to the directory above; failed CAN listening attempts are also retained.
 Old builds, software tests, and system deployment backups are no longer guaranteed to be fully retained. Static provenance and initial inference results in this directory's `evidence/` are unchanged.
 Later reorganized `reports/` remain at `/home/navbot/deployment-logs/retained-hardware-20261006/project-cleanup-20261005/archived-project/log/reports/`.
-See `DEPLOYMENT_CN.md` for source rollback and rebuild instructions.
+See `DEPLOYMENT.md` for source rollback and rebuild instructions.

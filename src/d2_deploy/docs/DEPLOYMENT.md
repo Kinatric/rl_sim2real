@@ -1,9 +1,9 @@
 # RK3576 D2 Deployment and D2W Extension
 
-> Maintainer reference. See [Field Operations](OPERATIONS_CN.md) for daily use, [Log Troubleshooting](TROUBLESHOOTING_CN.md) for faults, and the [Onboard Baseline](CURRENT_STATE_CN.md) for current defaults/models. Dated sections record changes at that time, not current full-scope real-robot acceptance.
+> Maintainer reference. See [Field Operations](OPERATIONS.md) for daily use, [Log Troubleshooting](TROUBLESHOOTING.md) for faults, and the [Onboard Baseline](CURRENT_STATE.md) for current defaults/models. Dated sections record changes at that time, not current full-scope real-robot acceptance.
 
 Working directory: `/home/navbot/project/rl_sim2real`. Target: ROS 2 Jazzy, ARM64, headless CPU inference.
-Initial deployment results: `ACCEPTANCE_CN.md` in this directory. Current layout and common entry points: project root README.
+Initial deployment results: `ACCEPTANCE.md` in this directory. Current layout and common entry points: project root README.
 Source inventory and initial inference results: this directory's `evidence/`. Current version, revalidation, and logs: workspace `log/`.
 Historical measurements: `/home/navbot/deployment-logs/retained-hardware-20261006/`; old-directory cleanup records: Git commit `36a046c`.
 
@@ -44,7 +44,7 @@ ros2 launch rl_sar rl_real_d2.launch.py test:=true check_config:=true
 ```
 
 `rl_real_bridge` replaces itself with the D2 program through `execv`, leaving one control process with the same PID, standard input, and signal path.
-It does not fall back to Unitree or unimplemented robots. ROS launch provides complete control; SSH/tmux keyboard input reads /dev/tty directly. See [Single-Node ROS2](ROS2_CN.md).
+It does not fall back to Unitree or unimplemented robots. ROS launch provides complete control; SSH/tmux keyboard input reads /dev/tty directly. See [Single-Node ROS2](ROS2.md).
 
 `--test` alone enters real-hardware testing and may enable motors; it is not read-only. This acceptance used only `--test --check-config` or `--simulate`.
 This deployment does not include hardware-motion acceptance. Production startup remains constrained by configured `commissioned` and watchdog acceptance records; RL also requires IMU calibration.
@@ -62,7 +62,7 @@ CAN/feedback freshness, faults, joint limits, speed, torque, temperature, contro
 
 ## USB Controller
 
-RL and standalone stand/lie use in-process controller reading through `rl_real_d2_headless.launch.py`; `sys_joystick_device` selects the device. See the [Controller Guide](GAMEPAD_CN.md) for tmux, CAN initialization, and button combinations.
+RL and standalone stand/lie use in-process controller reading through `rl_real_d2_headless.launch.py`; `sys_joystick_device` selects the device. See the [Controller Guide](GAMEPAD.md) for tmux, CAN initialization, and button combinations.
 
 ## Terminal Keys
 
@@ -103,7 +103,7 @@ Register D2W with the unified entry after adding its adapter/control entry. Mult
 
 ## Current Configuration and Historical Sources
 
-Current default motion file: `d2_motion_v1.yaml`; active policy is identified by actual SHA256. See the [Onboard Baseline](CURRENT_STATE_CN.md) for complete verification, hardware-check switches, and validation scope. `d2_mujoco.yaml` remains a separate configuration, no longer the bridge default. Deployment does not link MuJoCo; standalone simulation builds separately.
+Current default motion file: `d2_motion_v1.yaml`; active policy is identified by actual SHA256. See the [Onboard Baseline](CURRENT_STATE.md) for complete verification, hardware-check switches, and validation scope. `d2_mujoco.yaml` remains a separate configuration, no longer the bridge default. Deployment does not link MuJoCo; standalone simulation builds separately.
 
 Initial port sources: `yongqingzs/rl_sim2real` commit `0f59f5f2fbcc04e72ae6ec6aa2662fcb6aadea10` and `lixiang/D1_rl_sar` commit `b85f2cc007c016e5c0f2bf4755c79dce7ca6e843`. Source manifests/initial inference records are in `evidence/`; the 31500 source-model hash there is not the current active-model hash.
 
@@ -125,7 +125,7 @@ This round only built/deployed; at the user's request, no new tests or real moti
 
 `verify_d2.sh` runs software only: selected onboard-package tests, 160 offline reference cases, 100 repeated inferences, configuration checks, software state transitions, and fault injection.
 Reference tolerance: `abs(actual-expected) <= 1e-5 + 1e-4*abs(expected)`.
-Passing tests establishes only their software assertions. Current RL runtime faults may enter Passive fault damping and wait for exit. See [ROS2 Exception Handling](ROS2_CN.md); historical normal-exit descriptions must not replace current fault interpretation.
+Passing tests establishes only their software assertions. Current RL runtime faults may enter Passive fault damping and wait for exit. See [ROS2 Exception Handling](ROS2.md); historical normal-exit descriptions must not replace current fault interpretation.
 
 Independent maintenance checks use `scripts/imu_readonly.py` and `scripts/can_readonly.sh`, separately from motor control. The latter sends no motor frames but requires initially DOWN interfaces and changes interface state/listen-only; it is not a nonintrusive runtime query.
 CAN listening uses listen-only for 10 seconds per channel, prohibits frame transmission, and restores DOWN afterward. No received frames does not prove healthy motor communication.

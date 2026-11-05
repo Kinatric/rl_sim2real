@@ -14,4 +14,4 @@ The current model uses a 1200-frame regression baseline to validate inputs, acti
 
 Exit control before replacing the model. Select a complete policy bundle and verify the observation layout, joint order, action scale, inputs and outputs, configuration hash, and acceptance records. The configured SHA256 must match the intended model; do not simply overwrite files to suppress errors. Software validation does not automatically change the pending hardware acceptance status.
 
-[Current Onboard Baseline](../../src/d2_deploy/docs/CURRENT_STATE_CN.md) · [Deployment and Maintenance](../../src/d2_deploy/docs/DEPLOYMENT_CN.md)
+[Current Onboard Baseline](../../src/d2_deploy/docs/CURRENT_STATE.md) · [Deployment and Maintenance](../../src/d2_deploy/docs/DEPLOYMENT.md)

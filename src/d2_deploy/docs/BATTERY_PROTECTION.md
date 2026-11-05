@@ -1,6 +1,6 @@
 # Low-Battery Lie-Down and Exit Protection
 
-[Field Operations](OPERATIONS_CN.md) · [Log Troubleshooting](TROUBLESHOOTING_CN.md) · [Current Motion Configuration](CURRENT_STATE_CN.md)
+[Field Operations](OPERATIONS.md) · [Log Troubleshooting](TROUBLESHOOTING.md) · [Current Motion Configuration](CURRENT_STATE.md)
 
 Hardware RL and stand-only entry points share this protection. The independent `yde_bms` node remains read-only; the motion program subscribes to `/battery/state` without accessing RS485, writing the BMS, or shutting down Linux.
 
@@ -15,7 +15,7 @@ Hardware RL and stand-only entry points share this protection. The independent `
 
 ## Completion Confirmation and Faults
 
-The joint-settling thresholds below describe the original battery-exit branch. Completion of the current default adaptive motion is managed by the shared trajectory; these historical thresholds must not be interpreted as identical confirmation in every motion mode. Interpret the actual mode, logs, and exit fields together. `trajectory and unloading commands sent` is not equivalent to `joint settling and unloading confirmed`; neither proves body-ground contact. See the [Onboard Baseline](CURRENT_STATE_CN.md) for current modes and validation scope.
+The joint-settling thresholds below describe the original battery-exit branch. Completion of the current default adaptive motion is managed by the shared trajectory; these historical thresholds must not be interpreted as identical confirmation in every motion mode. Interpret the actual mode, logs, and exit fields together. `trajectory and unloading commands sent` is not equivalent to `joint settling and unloading confirmed`; neither proves body-ground contact. See the [Onboard Baseline](CURRENT_STATE.md) for current modes and validation scope.
 
 Battery-triggered GetDown checks every joint before unloading: error from the lie-down target ≤0.15 rad and speed ≤0.5 rad/s, maintained for 0.2 seconds. Ordinary manual B-button operation retains its original timing.
 

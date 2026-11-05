@@ -1,6 +1,6 @@
 # Mixed Terrain and Zero-Velocity Policy Drift Correction
 
-> Historical analysis: results apply to the model and terrain of 2026-10-02, not acceptance of the current active model. See the [Baseline](../d2_deploy/docs/CURRENT_STATE_CN.md) for current onboard identity.
+> Historical analysis: results apply to the model and terrain of 2026-10-02, not acceptance of the current active model. See the [Baseline](../d2_deploy/docs/CURRENT_STATE.md) for current onboard identity.
 
 2026-10-02, WSL Ubuntu-24.04 x86_64. Baseline commit `9c967da`. Board 172 and the D1 project were unchanged.
 

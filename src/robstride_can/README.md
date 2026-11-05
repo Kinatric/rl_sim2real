@@ -9,7 +9,7 @@ ctest --test-dir build/robstride_can --output-on-failure
 python3 -B scripts/test_rs06_zero.py
 ```
 
-See the [Motor Zeroing / CAN ID Manual](../d2_deploy/docs/MOTOR_TOOLS_CN.md) for current entry points and procedures. See the [Troubleshooting Manual](../d2_deploy/docs/TROUBLESHOOTING_CN.md) for logs and CAN / motor connection-loss diagnosis. The old `real_d2_stand.sh` and `README_D2_ZERO_CN.md` are no longer entry points.
+See the [Motor Zeroing / CAN ID Manual](../d2_deploy/docs/MOTOR_TOOLS.md) for current entry points and procedures. See the [Troubleshooting Manual](../d2_deploy/docs/TROUBLESHOOTING.md) for logs and CAN / motor connection-loss diagnosis. The old `real_d2_stand.sh` and `README_D2_ZERO.md` are no longer entry points.
 
 Configuration checks do not open hardware: from the project root, run `source scripts/env_d2.sh`, then `ros2 launch rl_sar rl_real_d2.launch.py mode:=stand test:=true check_config:=true`. Using only `test:=true` enters real-hardware testing.
 

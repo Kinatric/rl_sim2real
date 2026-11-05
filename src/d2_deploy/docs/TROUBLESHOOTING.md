@@ -1,6 +1,6 @@
 # D2 Log Inspection and Common Troubleshooting
 
-[Documentation Index](README.md) · [Daily Operations](OPERATIONS_CN.md) · [Zeroing and CAN IDs](MOTOR_TOOLS_CN.md) · [Current Validation Scope](CURRENT_STATE_CN.md)
+[Documentation Index](README.md) · [Daily Operations](OPERATIONS.md) · [Zeroing and CAN IDs](MOTOR_TOOLS.md) · [Current Validation Scope](CURRENT_STATE.md)
 
 Preserve complete logs before/after a fault before narrowing it to remote input, CAN channel, motor, or IMU. An active service, UP interface, or exited process alone establishes neither readiness nor completed stopping.
 
@@ -34,7 +34,7 @@ journalctl -k -b -n 100 --no-pager
 
 When the interactive terminal loads `scripts/d2_journal.bash`, the first command refreshes RL `req/applied` velocities on one line while retaining warnings/states line by line. Raw journal records remain. Without it, logs scroll normally. `req` is requested velocity and `applied` policy input; neither is measured robot velocity.
 
-**Ctrl+C in this log terminal only closes the viewer; it does not stop the robot.** Ctrl+C in the manual control terminal requests that session's exit. Launcher sessions exit through Select / SA; see [Field Operations](OPERATIONS_CN.md).
+**Ctrl+C in this log terminal only closes the viewer; it does not stop the robot.** Ctrl+C in the manual control terminal requests that session's exit. Launcher sessions exit through Select / SA; see [Field Operations](OPERATIONS.md).
 
 Log time follows onboard settings. `date -Is` shows current time/timezone; `journalctl -o short-iso-precise` shows the offset. Observed onboard logs have used `+00:00`, 8 hours behind Beijing. Specify timezone for fixed-window queries; do not treat local Beijing time as onboard time.
 
@@ -66,7 +66,7 @@ Log time follows onboard settings. `date -Is` shows current time/timezone; `jour
 | `CAN must be UP`, bitrate mismatch, normal CAN mode required | Check 1 Mbps, classic CAN, UP, LISTEN-ONLY/LOOPBACK off | Follow [Recovery](#recovery); never reconfigure during motion |
 | BUS-OFF, ERROR-PASSIVE, rising error counters | Wiring, power, termination, bitrate, physical layer | Resolve cause; do not sustain operation by repeated restarts/ignored errors |
 | `CAN already owned`, process/lock `Start rejected` | Another control/calibration session or incomplete exit | Exit owner normally and confirm cleanup; do not delete locks to bypass exclusion |
-| `CAN identity discovery failed` | Discovered ID/UID count differs from three per bus | Check channels/wiring; handle duplicate IDs through [Isolation](MOTOR_TOOLS_CN.md#can-id) |
+| `CAN identity discovery failed` | Discovered ID/UID count differs from three per bus | Check channels/wiring; handle duplicate IDs through [Isolation](MOTOR_TOOLS.md#can-id) |
 | `Multiple UIDs replied on one CAN ID` / `Zero or duplicate discovered motor UID` | Identity conflict or unreliable replies | Preserve full scans; do not guess ID changes; isolate and verify |
 | `Enable was not confirmed by all twelve motors` | Inspect `unconfirmed:`, per-motor `enable feedback:`, per-bus `enable transport:` | Locate joint/bus and inspect feedback/faults; do not assume whole-bus disconnection |
 | `missing_feedback` / `stale_feedback` / `Pre-enable feedback refresh timed out` | Missing/stale feedback or no reply to this STOP refresh | Check joint, `age_ms`, channel counters, power; restart after fresh feedback is restored |
@@ -137,7 +137,7 @@ ps -eo pid,ppid,etimes,args | grep -E 'rl_real_d2|rl_real_bridge|set_d2_|set_rs0
 journalctl -k -b --since "10 minutes ago" --no-pager
 ```
 
-Known onboard time-sync jumps can trigger the CAN timestamp converter's 20 ms rejection window; see the [Current Baseline](CURRENT_STATE_CN.md). If `rx_stale` increases, preserve time-sync and startup logs together. Do not change clocks, relax feedback deadlines, or automatically reset buses during operation.
+Known onboard time-sync jumps can trigger the CAN timestamp converter's 20 ms rejection window; see the [Current Baseline](CURRENT_STATE.md). If `rx_stale` increases, preserve time-sync and startup logs together. Do not change clocks, relax feedback deadlines, or automatically reset buses during operation.
 
 ## 5. Controllers, Battery, and Fault Damping
 
@@ -145,7 +145,7 @@ LiteRadio 4 valid HID reports absent for over 800 ms latch `input_timeout` and r
 
 After exit, a new Select press/release or SA off→on is required. Connecting another controller never switches an active run. A present USB receiver does not establish a healthy wireless link.
 
-Battery protection rejects enabling without data. During normal operation, no update for over 3 seconds only warns; two consecutive valid SOC ≤5% samples latch low-battery exit. Recovering charge does not cancel it. See [Battery Protection](BATTERY_PROTECTION_CN.md); candidate-motion battery policies are documented separately and must not be mixed.
+Battery protection rejects enabling without data. During normal operation, no update for over 3 seconds only warns; two consecutive valid SOC ≤5% samples latch low-battery exit. Recovering charge does not cancel it. See [Battery Protection](BATTERY_PROTECTION.md); candidate-motion battery policies are documented separately and must not be mixed.
 
 RL faults may enter Passive fault damping: healthy motors continue damping, faulty motors are excluded, and the process may stay alive. Recovered communication does not re-enable excluded motors. Request exit with launcher Select/SA or manual-control Ctrl+C, then observe STOP/restoration. Damping consumes power and is not long-term shutdown.
 
@@ -223,4 +223,4 @@ Also copy files explicitly identified by this session's logs into the directory 
 - RL CSV: path from this run's `CSV ...` message. Default directory remains `~/deployment-logs/d2-real-rl31500/`; the name does not establish model 31500. Stand may have no CSV unless requested.
 - Zeroing/ID setup: `result.json`, `manifest.json` if present, and `frames.jsonl` in this run's `~/deployment-logs/d2-rs06/` subdirectory.
 
-Correlate by boot, time window, `Control process started pid=`, `report=`, and `CSV` paths; PIDs may be reused after reboot. Include [Current Baseline Check](CURRENT_STATE_CN.md) output when handing evidence to maintainers.
+Correlate by boot, time window, `Control process started pid=`, `report=`, and `CSV` paths; PIDs may be reused after reboot. Include [Current Baseline Check](CURRENT_STATE.md) output when handing evidence to maintainers.

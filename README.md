@@ -8,12 +8,12 @@ Onboard directory: `/home/navbot/project/rl_sim2real`. Repository: [Kinatric/rl_
 
 | Task | Start here |
 |---|---|
-| Power on, start, stand up, walk, lie down, and exit | [Field Operations Manual](src/d2_deploy/docs/OPERATIONS_CN.md) |
-| Check Xbox / LiteRadio 4 controls and automatic selection rules | [Controller Guide](src/d2_deploy/docs/GAMEPAD_CN.md) |
-| Set motor zero positions | [Motor Zeroing Procedure](src/d2_deploy/docs/MOTOR_TOOLS_CN.md#zero) |
-| Set CAN IDs, resolve conflicts, and resume interrupted setup | [CAN ID Setup Procedure](src/d2_deploy/docs/MOTOR_TOOLS_CN.md#can-id) |
-| Inspect logs and troubleshoot CAN / motor connection loss or startup failures | [Logs and Troubleshooting](src/d2_deploy/docs/TROUBLESHOOTING_CN.md) |
-| Verify the current configuration, model, and scope of validation | [Current Onboard Baseline](src/d2_deploy/docs/CURRENT_STATE_CN.md) |
+| Power on, start, stand up, walk, lie down, and exit | [Field Operations Manual](src/d2_deploy/docs/OPERATIONS.md) |
+| Check Xbox / LiteRadio 4 controls and automatic selection rules | [Controller Guide](src/d2_deploy/docs/GAMEPAD.md) |
+| Set motor zero positions | [Motor Zeroing Procedure](src/d2_deploy/docs/MOTOR_TOOLS.md#zero) |
+| Set CAN IDs, resolve conflicts, and resume interrupted setup | [CAN ID Setup Procedure](src/d2_deploy/docs/MOTOR_TOOLS.md#can-id) |
+| Inspect logs and troubleshoot CAN / motor connection loss or startup failures | [Logs and Troubleshooting](src/d2_deploy/docs/TROUBLESHOOTING.md) |
+| Verify the current configuration, model, and scope of validation | [Current Onboard Baseline](src/d2_deploy/docs/CURRENT_STATE.md) |
 | Find deployment, ROS2, simulation, and historical acceptance records | [Complete Documentation Index](src/d2_deploy/docs/README.md) |
 
 ## Most Common Log Command
@@ -22,7 +22,7 @@ Onboard directory: `/home/navbot/project/rl_sim2real`. Repository: [Kinatric/rl_
 journalctl -u d2-select-launcher.service -f
 ```
 
-Ctrl+C only closes this log viewer. An `active` service status only indicates that the listener is running; after startup, wait for `Ready for A` or `Ready for SD` before operating the robot. For a normal shutdown, verify `stopped=1 parameters_restored=1` and the report for that shutdown. See [Field Operations](src/d2_deploy/docs/OPERATIONS_CN.md) for details.
+Ctrl+C only closes this log viewer. An `active` service status only indicates that the listener is running; after startup, wait for `Ready for A` or `Ready for SD` before operating the robot. For a normal shutdown, verify `stopped=1 parameters_restored=1` and the report for that shutdown. See [Field Operations](src/d2_deploy/docs/OPERATIONS.md) for details.
 
 ## Configuration Checks
 
@@ -39,8 +39,8 @@ Using `test:=true` on its own accesses real hardware; it is not a simulation swi
 
 ## Development and Maintenance
 
-- [Dependencies, Build, and Rollback](src/d2_deploy/docs/DEPLOYMENT_CN.md) · [Offline Dependency Packages](library/packages/README.md)
-- [ROS2 Interfaces](src/d2_deploy/docs/ROS2_CN.md) · [MuJoCo Simulation](src/d2_sim/README.md)
-- [Battery Node](src/yde_bms/README.md) · [Low-Battery Protection](src/d2_deploy/docs/BATTERY_PROTECTION_CN.md)
+- [Dependencies, Build, and Rollback](src/d2_deploy/docs/DEPLOYMENT.md) · [Offline Dependency Packages](library/packages/README.md)
+- [ROS2 Interfaces](src/d2_deploy/docs/ROS2.md) · [MuJoCo Simulation](src/d2_sim/README.md)
+- [Battery Node](src/yde_bms/README.md) · [Low-Battery Protection](src/d2_deploy/docs/BATTERY_PROTECTION.md)
 
 `src/` contains six onboard packages and the standalone simulation, `scripts/` contains tools, `policy/` contains models, and `library/` contains dependencies. `build*/install*/log*/` directories contain generated artifacts. Documentation in the source tree can be read immediately after editing; installed copies are updated during the next regular build. There is no need to restart services to view documentation.

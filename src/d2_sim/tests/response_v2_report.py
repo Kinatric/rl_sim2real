@@ -144,7 +144,7 @@ Full matrix: **{runs['full-v2']['passed']}/{runs['full-v2']['total']}** passed; 
 
 - [Response curves](response-v2-curves-20261008.png): startup, stick release and joystick mapping.
 - [Complete machine-readable evidence](response-v2-validation-20261008.json): per-case stopping time, displacement, tilt, contact, joint violations, torque clipping, software/ARM logs, source hashes and prior-version snapshot hashes.
-- Regression entry: `src/d2_sim/tests/velocity_regression.cpp`; v1 comparison build entry: `build_response_baseline.py`; report entry: `response_v2_report.py`. Full commands are in the [usage guide](VELOCITY_CONTROL_CN.md).
+- Regression entry: `src/d2_sim/tests/velocity_regression.cpp`; v1 comparison build entry: `build_response_baseline.py`; report entry: `response_v2_report.py`. Full commands are in the [usage guide](VELOCITY_CONTROL.md).
 - Only this parameter set is used, without a broad parameter sweep. Normal input still allows simultaneous full-scale commands on all three axes. High-speed failures neither prevent delivery of the input layer nor establish full-range real-robot acceptance.
 
 ## Design references

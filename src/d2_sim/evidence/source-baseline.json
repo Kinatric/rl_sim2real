@@ -13,7 +13,7 @@
     "scripts/test_d2_can_ids.py": "06017d46608d4b661b235cd1098b3e061ddf1b53f108ff94018637f0693a9653",
     "scripts/test_d2_motor_tools.py": "d66ca679d42b9e505650c2955587d9b4231a96590a9f9f078e4a92f9a044691d",
     "scripts/test_rs06_zero.py": "77377a60b85f29c0617373da10560b33fcf41115ea8602ddfd5d0d9c9d2e2fc5",
-    "src/d2_deploy/docs/MOTOR_TOOLS_CN.md": "42917d668020211592089dd7a9157dc3a5f0e1e8abc85543803757191d1249bb"
+    "src/d2_deploy/docs/MOTOR_TOOLS.md": "42917d668020211592089dd7a9157dc3a5f0e1e8abc85543803757191d1249bb"
   },
   "active_policy_link": "../d2_moe_cts_31500/policy.onnx",
   "policy_sha256": "c0f9a44ddf209b593dafb7b4e52e857e17a196bbf4bb8a9aa6f8100bb6832170",
@@ -29,7 +29,7 @@
     "scripts/test_d2_can_ids.py",
     "scripts/test_d2_motor_tools.py",
     "scripts/test_rs06_zero.py",
-    "src/d2_deploy/docs/MOTOR_TOOLS_CN.md"
+    "src/d2_deploy/docs/MOTOR_TOOLS.md"
   ],
   "inherited_readme_preserved": true
 }
