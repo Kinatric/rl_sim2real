@@ -1,4 +1,4 @@
-# rl_sim2real: RK3576 D2
+# rl_sim2real: Kinatric D2
 
 ROS 2 Jazzy / ARM64, with support for D2 stand-up and lie-down motions, CPU-based ONNX policies, Xbox / LiteRadio 4 remote control, keyboard and navigation control, battery monitoring, and standalone MuJoCo simulation.
 
