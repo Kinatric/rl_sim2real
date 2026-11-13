@@ -28,3 +28,7 @@ Using `test:=true` alone accesses real hardware. Pending hardware acceptance ind
 [Deployment and Rollback](docs/DEPLOYMENT.md) · [ROS2 Interfaces](docs/ROS2.md) · [Velocity Control](docs/VELOCITY_CONTROL.md) · [Low-Battery Protection](docs/BATTERY_PROTECTION.md) · [MuJoCo Simulation](../d2_sim/README.md)
 
 The README and docs in this directory are installed to `install/share/d2_deploy/` by the existing CMake configuration. Editing source documentation does not automatically update installed copies.
+
+## Kinatric licensing
+
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../LICENSING.md), [full license texts](../../LICENSES/) and [third-party notices](../../THIRD_PARTY_NOTICES.md).

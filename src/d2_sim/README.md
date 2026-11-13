@@ -75,3 +75,7 @@ The `velocity_dynamics` CTest reports dynamics failures as failures; `--quick` d
 Only `policy/d2_active` is shipped. Default motor parameters are in `src/d2_sim/config/motor.yaml`; the script and direct binary launch use the same default path, which can still be overridden with `--motor-config`. The structural reference XML is retained for physics-consistency tests. The 31500 inference samples and V4-specific tests have been removed; general control, model-identity, and simulation tests remain. All paths are relative to the repository root.
 
 `evidence/` and old acceptance records are evidence for their respective historical versions, not acceptance results for the current model.
+
+## Kinatric licensing
+
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../LICENSING.md), [full license texts](../../LICENSES/) and [third-party notices](../../THIRD_PARTY_NOTICES.md).

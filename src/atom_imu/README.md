@@ -75,3 +75,7 @@ The receive thread only updates fixed-size counters/snapshots; it does not forma
 This diagnostics update does not add startup waits, automatic reconnection, or USB resets. Production `Serial::close()` clears ECHO/ECHONL when restoring the original settings to avoid echoing input back to the IMU.
 Other terminal flags, baud rate, and HUPCL policy are unchanged; echo remains disabled after closing. Diagnostics and echo verification alone cannot establish
 that the historical intermittent no-data issue has been resolved.
+
+## Kinatric licensing
+
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../LICENSING.md), [full license texts](../../LICENSES/) and [third-party notices](../../THIRD_PARTY_NOTICES.md).

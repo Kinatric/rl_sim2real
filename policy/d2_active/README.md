@@ -15,3 +15,7 @@ The current model uses a 1200-frame regression baseline to validate inputs, acti
 Exit control before replacing the model. Select a complete policy bundle and verify the observation layout, joint order, action scale, inputs and outputs, configuration hash, and acceptance records. The configured SHA256 must match the intended model; do not simply overwrite files to suppress errors. Software validation does not automatically change the pending hardware acceptance status.
 
 [Current Onboard Baseline](../../src/d2_deploy/docs/CURRENT_STATE.md) · [Deployment and Maintenance](../../src/d2_deploy/docs/DEPLOYMENT.md)
+
+## Licensing
+
+Kinatric-owned weights in `policy.onnx` are explicitly licensed under **GPL-3.0-or-later**. See [the artifact notice](policy.onnx.license), [full license](COPYING), and [repository coverage](../../LICENSING.md). Any third-party portions retain their original terms. Before releasing a policy bundle, confirm ownership and training provenance and provide the required corresponding source, including its preferred editable form and applicable training/export configuration and scripts. The current training iteration remains unconfirmed as described above.

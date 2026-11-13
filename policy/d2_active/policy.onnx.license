@@ -1,0 +1,6 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+
+Kinatric-owned trained weights in policy.onnx are licensed under GNU GPL version 3 or any later version; see COPYING. Any third-party portions retain their original rights and notices.
+Artifact SHA256: a749be09cec7a10d73ae33d43076fe28ceccee38f102236317bde2085f07dc45
+
+Before release, confirm ownership, training provenance and the corresponding source package, including the preferred editable checkpoint and applicable configuration/export scripts. The training iteration is not yet established by the recorded provenance. This grant does not certify third-party rights or source completeness.

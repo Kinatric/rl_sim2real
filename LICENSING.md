@@ -1,0 +1,30 @@
+# Licensing
+
+Kinatric licenses its own software and firmware contributions under **GNU GPL version 3 or any later version (GPL-3.0-or-later)** and its own robot hardware designs under **CERN-OHL-W-2.0**. These grants apply only to rights held by Kinatric and contributors authorized to make the grant. They do not claim ownership of upstream work.
+
+The full, unmodified texts are in [LICENSES/GPL-3.0-or-later.txt](LICENSES/GPL-3.0-or-later.txt) and [LICENSES/CERN-OHL-W-2.0.txt](LICENSES/CERN-OHL-W-2.0.txt). The root LICENSE contains the software license; this document defines its scope.
+
+## Coverage
+
+| Material | Applicable terms |
+| --- | --- |
+| `src/`, `scripts/`, build/configuration files and software documentation | GPL-3.0-or-later for Kinatric-owned software and modifications, excluding the exceptions below. |
+| `library/ruckig/`, `src/d2_sim/third_party/lodepng/`, bundled/downloaded dependencies | Original third-party licenses and notices. |
+| `src/d2_sim/models/`, `src/d2_sim/tests/fixtures/training_d2.xml` | CERN-OHL-W-2.0 only for Kinatric-owned robot design portions; imported portions retain their original terms. See provenance and THIRD_PARTY_NOTICES.md. |
+| `policy/d2_active/policy.onnx` | GPL-3.0-or-later for Kinatric-owned weights; see the adjacent artifact notice and provenance review requirements. Third-party rights, if any, remain subject to their original terms. |
+
+Existing third-party file headers, component LICENSE files and attribution notices remain authoritative for the upstream portions they identify. Kinatric-owned modifications to software are GPL-3.0-or-later, including when combined with compatible permissively licensed upstream code. Preserve those upstream notices as well as the GPL notice when distributing the combined work. An existing upstream SPDX header is not permission to distribute later Kinatric-owned modifications solely under that upstream license. Unmodified third-party components remain under their original terms. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Hardware grants cover Kinatric-owned CAD, drawings, BOMs, robot-description geometry and hardware parameters in the paths identified above; executable control/training/launch code remains software. Imported designs are not automatically relicensed. Kinatric-owned trained policy weights and checkpoints are GPL-3.0-or-later. No rights to third-party weights, trademarks, logos, photographs, customer uploads or third-party datasets are granted merely because they are stored here or processed by this software. Existing grants for previously distributed revisions remain valid under their terms.
+
+## Commercial use, modification and redistribution
+
+Both selected licenses permit commercial use, modification and redistribution subject to their terms. GPL distributions must include the required notices and corresponding source; installation information is required where GPL section 6 applies. Independent works do not become GPL merely by aggregation. CERN-OHL-W distributions must satisfy the applicable Complete Source and Source Location obligations, including the preferred form for modification and required notices. Qualifying Available Components and External Material retain their own terms. The license texts control.
+
+Hardware Source Location: https://github.com/Kinatric/rl_sim2real (use the specific release or commit for the distributed hardware). Before distributing hardware, ensure recipients can obtain the required Complete Source; a private or incomplete repository alone is not sufficient.
+
+## Contributions and release notices
+
+New wholly Kinatric-owned source files should carry `SPDX-License-Identifier: GPL-3.0-or-later` and the actual copyright holder/year. New wholly Kinatric-owned hardware files should carry `SPDX-License-Identifier: CERN-OHL-W-2.0`, or a matching `<filename>.license` sidecar for binary formats. Preserve all original notices in mixed or imported files and identify the license of Kinatric modifications separately; do not replace another author's SPDX identifier or copyright holder. Include these license texts and applicable notices in source and binary packages.
+
+Kinatric-owned trained policies/checkpoints are explicitly GPL-3.0-or-later under this policy. Include an artifact-level license notice, ownership/provenance record and the required corresponding source in each release. Establish the preferred form for modifying the policy, including the editable checkpoint and applicable training/export configuration and scripts; an ONNX export alone must not be assumed sufficient. Licensing training code alone does not automatically license its outputs. Firmware from component vendors retains its vendor terms.

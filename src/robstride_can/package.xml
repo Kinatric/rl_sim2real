@@ -2,7 +2,10 @@
 <package format="3">
   <name>robstride_can</name><version>0.1.0</version>
   <description>RS06 protocol and SocketCAN libraries for D2 deployment and zero calibration.</description>
-  <maintainer email="navbot@example.invalid">NavBot</maintainer><license>MIT</license>
+  <maintainer email="navbot@example.invalid">NavBot</maintainer>
+  <!-- Kinatric contributions are GPL; retained upstream portions keep their license. -->
+  <license>GPL-3.0-or-later</license>
+  <license>MIT</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <test_depend>ament_cmake_gtest</test_depend>
   <export><build_type>ament_cmake</build_type></export>

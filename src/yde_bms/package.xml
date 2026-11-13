@@ -3,6 +3,8 @@
   <name>yde_bms</name><version>0.1.0</version>
   <description>Read-only Yunideal Modbus RTU battery monitor for ROS 2.</description>
   <maintainer email="maintainers@navbot.org">NavBot maintainers</maintainer>
+  <!-- Kinatric contributions are GPL; retained upstream portions keep their license. -->
+  <license>GPL-3.0-or-later</license>
   <license>Apache-2.0</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <build_depend>pkg-config</build_depend>

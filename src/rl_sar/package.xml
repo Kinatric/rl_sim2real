@@ -3,6 +3,8 @@
   <name>rl_sar</name><version>0.2.0</version>
   <description>Headless single-process robot dispatcher; D2 deployed, D2W extension reserved.</description>
   <maintainer email="navbot@example.invalid">navbot</maintainer>
+  <!-- Kinatric contributions are GPL; retained upstream portions keep their license. -->
+  <license>GPL-3.0-or-later</license>
   <license>Apache-2.0</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <depend>ament_index_cpp</depend>

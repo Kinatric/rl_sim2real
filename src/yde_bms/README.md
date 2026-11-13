@@ -120,3 +120,7 @@ The initial read-only probe on 2026-10-07 confirmed communication at 9600/8N1/ad
 design/full-charge capacity of 3 Ah, and one NTC channel, and supported all nine extended registers. The 16-cell requirement in the documentation
 must not be used as the configuration for this device. Measurements vary with battery state; see the
 [Implementation and Acceptance Record](ACCEPTANCE.md).
+
+## Kinatric licensing
+
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../LICENSING.md), [full license texts](../../LICENSES/) and [third-party notices](../../THIRD_PARTY_NOTICES.md).

@@ -46,3 +46,7 @@ The organization draws on the dependency and feature navigation in [rl_sar](http
 ## Validation After Policy Cleanup
 
 Only d2_active is currently shipped. `scripts/verify_d2.sh` uses the installed current model and 1200 frames of reference data, producing `active-policy-regression.log/json`. Historical `inference.json` and 31500 model records in evidence remain unchanged and are not current acceptance results. General control and protection tests are retained; V4-specific tests have been removed.
+
+## Kinatric licensing
+
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../../LICENSING.md), [full license texts](../../../LICENSES/) and [third-party notices](../../../THIRD_PARTY_NOTICES.md).
