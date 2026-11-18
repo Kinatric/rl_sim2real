@@ -5,7 +5,6 @@
   <maintainer email="maintainers@navbot.org">NavBot maintainers</maintainer>
   <!-- Kinatric contributions are GPL; retained upstream portions keep their license. -->
   <license>GPL-3.0-or-later</license>
-  <license>Apache-2.0</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <build_depend>pkg-config</build_depend>
   <build_depend>libmodbus-dev</build_depend>

@@ -7,9 +7,11 @@ The Kinatric grants in [LICENSING.md](LICENSING.md) do not replace third-party t
 - `src/d2_sim/third_party/lodepng/LICENSE`: Lode Vandevenne license; preserve verbatim.
 - `library/packages/onnxruntime-linux-aarch64-1.22.0.json` records the runtime archive and included license/notices. Preserve those notices with its binaries.
 - ROS, MuJoCo and other downloaded/system dependencies retain their own terms.
-- `src/d2_sim/models/PROVENANCE.json` identifies imported robot geometry. The exact upstream rights must be confirmed before treating any imported portions as Kinatric-owned hardware.
-- The explicit GPL-3.0-or-later grant for the active ONNX policy covers Kinatric-owned rights only. Its README records a hash but leaves the training iteration unconfirmed; confirm ownership and corresponding source before release, and do not infer provenance from an older model metadata file.
+- `src/d2_sim/models/PROVENANCE.json` records the historical locations and hashes of robot geometry. Kinatric confirms ownership of the D2/D2W robot designs and models; its published design files are CERN-OHL-W-2.0. Movement from an earlier Kinatric repository does not imply third-party ownership. Preserve genuine third-party notices.
+- Kinatric confirms that it trained and owns the active ONNX policy identified by SHA256 in `policy/d2_active/README.md`; it is GPL-3.0-or-later. Publish the matching editable checkpoint and applicable training/export code and configuration with the policy release. The exact training iteration is not established by the current records; do not infer it from older model metadata.
 
 This inventory describes the source snapshot, not a certification of every dependency or archive. Review the exact contents of each release, including embedded notices in vendor binaries.
 
 Paths in the inventory above are relative to the [repository root](https://github.com/Kinatric/rl_sim2real), not this package directory.
+
+Kinatric confirms ownership of the protocol-based `robstride_can` and `yde_bms` drivers. The Atom driver references [XRobot Atom SDK](https://github.com/xrobot-org/atom-sdk/tree/3947db65e1e00c85283c780c74f01425143bb9e2) for its protocol. Existing Atom Apache-2.0 notices are retained; Kinatric-owned additions remain GPL-3.0-or-later.

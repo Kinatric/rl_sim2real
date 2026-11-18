@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 #include "robstride_can/protocol.hpp"
 #include <cmath>
 #include <cstring>
