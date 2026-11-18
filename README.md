@@ -44,3 +44,9 @@ Using `test:=true` on its own accesses real hardware; it is not a simulation swi
 - [Battery Node](src/yde_bms/README.md) · [Low-Battery Protection](src/d2_deploy/docs/BATTERY_PROTECTION.md)
 
 `src/` contains six onboard packages and the standalone simulation, `scripts/` contains tools, `policy/` contains models, and `library/` contains dependencies. `build*/install*/log*/` directories contain generated artifacts. Documentation in the source tree can be read immediately after editing; installed copies are updated during the next regular build. There is no need to restart services to view documentation.
+
+## License
+
+Kinatric-owned software and firmware contributions are licensed under **GPL-3.0-or-later**. Kinatric-owned robot hardware designs and associated manufacturing documentation are licensed under **CERN-OHL-W-2.0**, subject to the file coverage in [LICENSING.md](LICENSING.md). Third-party material retains its original licenses and attribution; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Both full license texts are included in [LICENSES/](LICENSES/). Kinatric-owned trained policy weights are also GPL-3.0-or-later; see the coverage table and provenance requirements.
+
+PCB designs and PCB source files are proprietary and excluded from the hardware license grant. Native CAD part and assembly files remain private; published mechanical files are exports. See [LICENSING.md](LICENSING.md) for coverage.

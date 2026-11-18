@@ -3,6 +3,8 @@
   <name>d2_deploy</name><version>0.1.0</version>
   <description>Single-process D2 control with robot_core hardware adapters.</description>
   <maintainer email="navbot@example.invalid">navbot</maintainer>
+  <!-- Kinatric contributions are GPL; retained upstream portions keep their license. -->
+  <license>GPL-3.0-or-later</license>
   <license>BSD-3-Clause</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
   <depend>robot_core</depend><depend>robstride_can</depend><depend>atom_imu</depend>

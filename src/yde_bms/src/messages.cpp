@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 #include "yde_bms/messages.hpp"
 #include <algorithm>
 #include <iomanip>

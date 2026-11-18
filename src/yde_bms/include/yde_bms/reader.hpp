@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 #pragma once
 #include "yde_bms/model.hpp"
 #include <condition_variable>

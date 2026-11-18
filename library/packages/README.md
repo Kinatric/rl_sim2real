@@ -13,3 +13,7 @@ This directory is committed to Git and pushed to the LAN repository so that ARM6
 Preparation does not access the network, modify system libraries, load or execute ARM64 shared libraries, or open CAN/IMU devices. Existing libraries are reused when they match the manifest. If replacement is needed, the temporary directory is verified first, and the original directory is retained for recovery.
 
 To update the version, add a new pinned package and its manifest, update the version and library names in the preparation script, and repeat dependency and inference validation. Do not place `build/`, `install/`, `log/`, or simulation download caches in this directory.
+
+## Kinatric licensing
+
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../LICENSING.md), [full license texts](../../LICENSES/) and [third-party notices](../../THIRD_PARTY_NOTICES.md).

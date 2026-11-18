@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Real libmodbus + ROS node against a controllable PTY BMS; no real hardware."""
 import errno
 import os
