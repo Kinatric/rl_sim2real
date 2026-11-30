@@ -49,4 +49,4 @@ Only d2_active is currently shipped. `scripts/verify_d2.sh` uses the installed c
 
 ## Kinatric licensing
 
-Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../../LICENSING.md), [full license texts](../../../LICENSES/) and [third-party notices](../../../THIRD_PARTY_NOTICES.md).
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../../LICENSING.md), [full license texts](../../../licenses/) and [third-party notices](../../../THIRD_PARTY_NOTICES.md).

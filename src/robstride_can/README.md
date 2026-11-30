@@ -17,4 +17,4 @@ The old `rs06_bench`, `test_d2_rs06.sh`, `test_d2_four_motors.sh`, and four-moto
 
 ## Kinatric licensing
 
-Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../LICENSING.md), [full license texts](../../LICENSES/) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Kinatric-owned software contributions are GPL-3.0-or-later; Kinatric-owned hardware designs are CERN-OHL-W-2.0. Original third-party terms remain applicable. See [repository coverage](../../LICENSING.md), [full license texts](../../licenses/) and [third-party notices](../../THIRD_PARTY_NOTICES.md).

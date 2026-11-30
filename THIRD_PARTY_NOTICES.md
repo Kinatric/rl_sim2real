@@ -2,7 +2,7 @@
 
 The Kinatric grants in [LICENSING.md](LICENSING.md) do not replace third-party terms. Preserve existing notices and include the applicable license texts with redistributed components.
 
-- `LICENSES/rl_sim2real-upstream-Apache-2.0.txt` preserves the previous root license, including copyright 2024-2025 Ziqi Fan, verbatim. Existing Apache-2.0 headers remain intact.
+- `licenses/rl_sim2real-upstream-Apache-2.0.txt` preserves the previous root license, including copyright 2024-2025 Ziqi Fan, verbatim. Existing Apache-2.0 headers remain intact.
 - `library/ruckig/LICENSE`: MIT, Lars Berscheid; preserve the vendored source and notices.
 - `src/d2_sim/third_party/lodepng/LICENSE`: Lode Vandevenne license; preserve verbatim.
 - `library/packages/onnxruntime-linux-aarch64-1.22.0.json` records the runtime archive and included license/notices. Preserve those notices with its binaries.

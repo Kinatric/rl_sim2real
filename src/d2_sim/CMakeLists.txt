@@ -132,4 +132,4 @@ install(DIRECTORY config DESTINATION share/d2_mujoco_sim)
 
 # Ship software, hardware and upstream notices with the standalone simulator.
 install(FILES COPYING LICENSING.md THIRD_PARTY_NOTICES.md DESTINATION share/${PROJECT_NAME})
-install(DIRECTORY LICENSES DESTINATION share/${PROJECT_NAME})
+install(DIRECTORY licenses DESTINATION share/${PROJECT_NAME})
