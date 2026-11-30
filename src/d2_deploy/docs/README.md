@@ -41,7 +41,7 @@ The text preceding each command block states whether it is read-only, opens hard
 
 This directory is installed to `install/share/d2_deploy/docs/` by the package's existing CMake configuration. Relative links across packages and to the repository root follow the source-tree layout. Start from the root README for complete navigation; this documentation update does not rebuild installed copies.
 
-The organization draws on the dependency and feature navigation in [rl_sar](https://github.com/fan-ziqi/rl_sar) and the step-by-step workflow in the [Unitree Real-Robot Deployment Guide](https://github.com/unitreerobotics/unitree_rl_gym/blob/main/deploy/deploy_real/README.md). Devices, commands, and button mappings come from this project rather than being copied from upstream.
+The organization draws on the dependency and feature navigation in [rl_sar](https://github.com/fan-ziqi/rl_sar) and the step-by-step workflow in the [upstream reference](../../../THIRD_PARTY_NOTICES.md). Devices, commands, and button mappings come from this project rather than being copied from upstream.
 
 ## Validation After Policy Cleanup
 

@@ -44,7 +44,7 @@ ros2 launch rl_sar rl_real_d2.launch.py test:=true check_config:=true
 ```
 
 `rl_real_bridge` replaces itself with the D2 program through `execv`, leaving one control process with the same PID, standard input, and signal path.
-It does not fall back to Unitree or unimplemented robots. ROS launch provides complete control; SSH/tmux keyboard input reads /dev/tty directly. See [Single-Node ROS2](ROS2.md).
+It does not fall back to unsupported robots. ROS launch provides complete control; SSH/tmux keyboard input reads /dev/tty directly. See [Single-Node ROS2](ROS2.md).
 
 `--test` alone enters real-hardware testing and may enable motors; it is not read-only. This acceptance used only `--test --check-config` or `--simulate`.
 This deployment does not include hardware-motion acceptance. Production startup remains constrained by configured `commissioned` and watchdog acceptance records; RL also requires IMU calibration.

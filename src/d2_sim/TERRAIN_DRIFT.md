@@ -6,7 +6,7 @@
 
 ## Terrain Selection
 
-Combines steps, ramps, random blocks, and stepping stones commonly used for quadrupeds. Types reference the [Official Unitree MuJoCo terrain_tool](https://github.com/unitreerobotics/unitree_mujoco/tree/main/terrain_tool) and [Isaac Lab ROUGH_TERRAINS_CFG](https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab/isaaclab/terrains/config/rough.py). This independently built lightweight scene fits D2 dimensions; it neither copies a large training map nor requires Isaac Lab.
+Combines steps, ramps, random blocks, and stepping stones commonly used for quadrupeds. Types reference the [upstream reference](../../THIRD_PARTY_NOTICES.md) and [Isaac Lab ROUGH_TERRAINS_CFG](https://github.com/isaac-sim/IsaacLab/blob/main/source/isaaclab/isaaclab/terrains/config/rough.py). This independently built lightweight scene fits D2 dimensions; it neither copies a large training map nor requires Isaac Lab.
 
 | Location | Geometry |
 |---|---|

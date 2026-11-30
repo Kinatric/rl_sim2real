@@ -13,3 +13,10 @@ The Kinatric grants in [LICENSING.md](LICENSING.md) do not replace third-party t
 This inventory describes the source snapshot, not a certification of every dependency or archive. Review the exact contents of each release, including embedded notices in vendor binaries.
 
 Kinatric confirms ownership of the protocol-based `robstride_can` and `yde_bms` drivers. The Atom driver references [XRobot Atom SDK](https://github.com/xrobot-org/atom-sdk/tree/3947db65e1e00c85283c780c74f01425143bb9e2) for its protocol. Existing Atom Apache-2.0 notices are retained; Kinatric-owned additions remain GPL-3.0-or-later.
+
+## Technical reference attribution
+
+- `src/d2_deploy/docs/ADAPTIVE_LIE_20261010.md` references [Official Unitree Deployment](https://github.com/unitreerobotics/unitree_rl_gym/blob/main/deploy/deploy_real/deploy_real.py); retain this upstream attribution.
+- `src/d2_deploy/docs/README.md` references [Unitree Real-Robot Deployment Guide](https://github.com/unitreerobotics/unitree_rl_gym/blob/main/deploy/deploy_real/README.md); retain this upstream attribution.
+- `src/d2_sim/README.md` references [Official Unitree Terrain Tool](https://github.com/unitreerobotics/unitree_mujoco/tree/main/terrain_tool); retain this upstream attribution.
+- `src/d2_sim/TERRAIN_DRIFT.md` references [Official Unitree MuJoCo terrain_tool](https://github.com/unitreerobotics/unitree_mujoco/tree/main/terrain_tool); retain this upstream attribution.
